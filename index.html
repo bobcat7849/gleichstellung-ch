@@ -239,6 +239,18 @@
     line-height: 1.42;
   }
 
+  .title-source {
+    max-width: 92ch;
+    margin: .2rem 0 1rem;
+    padding-top: .7rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .72rem;
+    line-height: 1.45;
+  }
+
+  .title-source strong { color: var(--ink); }
+
   .title-hint {
     margin-top: 1.6rem;
     color: var(--muted);
@@ -296,7 +308,6 @@
   }
 
   .cols--wide { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); }
-  .cols--method { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); }
   .cols--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
   .stack { display: grid; gap: .75rem; align-content: start; }
@@ -322,18 +333,6 @@
 
   .card--warn h3 { color: var(--amber); }
   .card p { font-size: .9rem; line-height: 1.42; }
-
-  .minihead {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: .5rem;
-    margin: 0 0 .55rem;
-    color: var(--muted);
-    font-size: .7rem;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-  }
 
   .points {
     display: grid;
@@ -380,36 +379,6 @@
   .tag--real { color: var(--red); }
   .tag--open { color: var(--amber); }
   .tag--none { color: var(--muted); }
-
-  .corrections {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: .45rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    counter-reset: corr;
-  }
-
-  .corrections li {
-    position: relative;
-    padding: .5rem .55rem .5rem 2rem;
-    border: 1px solid var(--line);
-    background: var(--card);
-    font-size: .76rem;
-    line-height: 1.32;
-    counter-increment: corr;
-  }
-
-  .corrections li::before {
-    content: counter(corr, decimal-leading-zero);
-    position: absolute;
-    left: .5rem;
-    top: .5rem;
-    color: var(--red);
-    font-size: .68rem;
-    font-weight: 800;
-  }
 
   .timeline {
     display: grid;
@@ -492,100 +461,28 @@
 
   .compare__item .small { font-size: .78rem; line-height: 1.38; }
 
-  .openlist {
-    display: grid;
-    gap: .45rem;
-    margin: 0;
-    padding-left: 1.3rem;
-  }
-
-  .openlist li {
-    padding-left: .15rem;
-    font-size: .82rem;
-    line-height: 1.38;
-  }
-
-  .openlist li::marker { color: var(--red); font-weight: 800; }
-
-  .notice {
-    margin-bottom: .8rem;
-    padding: .6rem .8rem;
-    border: 1px solid #d9c9a4;
-    background: #fbf6e8;
-    font-size: .82rem;
-  }
-
-  .notice strong { color: var(--amber); }
-
-  .sources {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(.8rem, 2vw, 1.6rem);
-  }
-
-  .source-group h3 {
-    margin: 0 0 .4rem;
-    padding-bottom: .3rem;
-    border-bottom: 1px solid var(--line);
-    color: var(--muted);
-    font-size: .66rem;
-    font-weight: 800;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-  }
-
-  .source-group ul {
-    display: grid;
-    gap: .35rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .source-group li {
-    padding-bottom: .3rem;
-    border-bottom: 1px dotted var(--line);
-    font-size: .76rem;
-    line-height: 1.35;
-  }
-
-  .source-group li span {
-    display: block;
-    color: var(--muted);
-    font-size: .66rem;
-  }
-
-  .source-group a { font-weight: 700; text-decoration: none; }
-  .source-group a:hover { text-decoration: underline; }
-
-  .research-link {
-    margin-top: 1rem;
-    padding-top: .7rem;
-    border-top: 1px solid var(--line);
-    font-size: .8rem;
-  }
-
-  .pagelist {
+  .toc {
     margin: 0;
     padding: 0;
     list-style: none;
     border-top: 1px solid var(--line);
   }
 
-  .pagelist__item,
-  .pagelist__hub {
+  .toc li { border-bottom: 1px solid var(--line); }
+
+  .toc a {
     display: grid;
     grid-template-columns: 2.2rem minmax(0, 1fr) auto;
-    gap: .2rem 1rem;
+    gap: .15rem 1rem;
     align-items: baseline;
-    padding: .55rem .2rem;
-    border-bottom: 1px solid var(--line);
+    padding: .5rem .2rem;
+    color: var(--ink);
+    text-decoration: none;
   }
 
-  .pagelist__item > div,
-  .pagelist__hub > div { min-width: 0; }
+  .toc a:hover .toc__title { color: var(--red); }
 
-  .pagelist__num {
+  .toc__num {
     color: var(--red);
     font-size: .66rem;
     font-weight: 800;
@@ -593,40 +490,30 @@
     letter-spacing: .08em;
   }
 
-  .pagelist__name {
+  .toc__text { min-width: 0; }
+
+  .toc__title {
+    display: block;
     font-size: 1.02rem;
     font-weight: 700;
-    line-height: 1.2;
-    text-decoration: none;
+    line-height: 1.25;
   }
 
-  .pagelist__name:hover { text-decoration: underline; }
-
-  .pagelist__url {
+  .toc__hint {
     display: block;
     margin-top: .1rem;
     color: var(--muted);
-    font-size: .7rem;
+    font-size: .72rem;
     line-height: 1.3;
-    overflow-wrap: anywhere;
   }
 
-  .pagelist time {
+  .toc__slide {
     color: var(--muted);
-    font-size: .76rem;
-    font-variant-numeric: tabular-nums;
+    font-size: .62rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
     white-space: nowrap;
   }
-
-  .pagelist__hub {
-    margin-top: 1rem;
-    padding: .8rem .7rem;
-    border: 1px solid var(--line);
-    border-left: 4px solid var(--red);
-    background: var(--card);
-  }
-
-  .pagelist__hub .pagelist__num { color: var(--muted); }
 
   /* Navigation */
   .controls {
@@ -689,11 +576,8 @@
   @media (max-width: 980px) {
     .cols,
     .cols--wide,
-    .cols--method,
-    .cols--3,
-    .sources { grid-template-columns: 1fr; }
+    .cols--3 { grid-template-columns: 1fr; }
 
-    .corrections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .title-grid { grid-template-columns: 1fr; }
     .title-mark { justify-self: start; width: min(38vw, 210px); box-shadow: 10px 10px 0 var(--ink); }
     .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -702,7 +586,6 @@
   }
 
   @media (max-width: 620px) {
-    .corrections { grid-template-columns: 1fr; }
     .slide__foot { padding-bottom: 3.4rem; }
     .controls button { padding: .45rem .5rem; }
     .title-copy h1 { font-size: clamp(2rem, 10vw, 3rem); }
@@ -724,14 +607,11 @@
 
     .cols { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
     .cols--wide { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr) !important; }
-    .cols--method { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr) !important; }
     .cols--3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
-    .corrections { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
     .title-grid { grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr) !important; }
     .timeline { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
     .timeline > div { border-bottom: 0 !important; }
     .compare { grid-template-columns: 1fr 1fr !important; }
-    .sources { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
 
     .slide,
     .slide.is-active {
@@ -776,16 +656,11 @@
     .title-mark { width: 150pt; }
     .title-copy .lead { font-size: 10pt; }
     .title-note { margin-top: .5rem; font-size: 8pt; }
+    .title-source { margin-top: .3rem; padding-top: .4rem; font-size: 7.5pt; }
 
-    .sources { gap: .6rem; }
-    .source-group h3 { margin-bottom: .2rem; padding-bottom: .2rem; font-size: 6.5pt; }
-    .source-group ul { gap: .2rem; }
-    .source-group li { padding-bottom: .18rem; font-size: 7.2pt; line-height: 1.25; }
-    .source-group li span { font-size: 6.4pt; }
-    .research-link { margin-top: .5rem; padding-top: .4rem; font-size: 7.5pt; }
+    .toc a { padding: .35rem .2rem; }
 
     .card,
-    .corrections li,
     .timeline,
     .compare,
     .compare__item { background: #fff !important; }
@@ -819,57 +694,118 @@
         </div>
         <div class="title-mark" aria-hidden="true"></div>
       </div>
+      <p class="title-source"><strong>Quellen:</strong> konsolidierte Fedlex-Texte (fedlex.admin.ch), nur Bundesrecht, Stand 12.2026 — Details, Methodik und Normliste: <a href="research/legal-gender-differences-switzerland.md">research/legal-gender-differences-switzerland.md</a>.</p>
       <footer class="slide__foot">
-        <span>Gleichstellung CH · Bundesrecht · Fedlex · 14 Folien</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+        <span>Gleichstellung CH · Bundesrecht · Fedlex · 11 Folien</span>
       </footer>
     </div>
   </section>
 
-  <!-- 02 Methode -->
-  <section class="slide" id="folie-2" aria-label="Methode und Abgrenzung">
+  <!-- 02 Inhalt -->
+  <section class="slide" id="folie-2" aria-label="Inhaltsverzeichnis">
     <div class="slide__inner">
       <header class="slide__head">
-        <p class="kicker">Methode &amp; Abgrenzung</p>
+        <p class="kicker">Inhalt</p>
         <span class="slide__num">02</span>
       </header>
-      <h2>So wurde geprüft — und was nicht</h2>
+      <h2>Themen im Überblick</h2>
+      <p class="lead">Neun Rechtsgebiete — jede Zeile führt direkt zur Folie.</p>
 
-      <div class="cols cols--method">
-        <div class="stack">
-          <div class="card card--accent">
-            <h3>Methode</h3>
-            <p>Jede Norm im konsolidierten Erlasstext auf Fedlex geprüft — Filestore-HTML, Abruf über den Fedlex-Datenendpunkt. Das Konsolidierungsdatum des gelesenen Textes steht bei jeder Quelle.</p>
-          </div>
-          <div class="card">
-            <h3>Quellen</h3>
-            <p>Nur Bundesrecht, nur Fedlex. Keine Sekundärliteratur, Blogs oder Kanzleiseiten. Wo der Wortlaut nicht zugänglich war: «nicht geprüft» statt Vermutung.</p>
-          </div>
-          <div class="card">
-            <h3>Abgrenzung &amp; Begriff</h3>
-            <p>Kantonales Recht (Steuertarife, Ergänzungsleistungen, Stipendien) knüpft häufig an den Zivilstand an — hier nur Hinweis. «Unterschied» = Norm, die ausdrücklich an das Geschlecht anknüpft oder faktisch nur ein Geschlecht trifft (z. B. Schwangerschaft).</p>
-          </div>
-        </div>
-
-        <div>
-          <h3 class="minihead">Korrekturen am Auftrag <span class="tag tag--open">9 Angaben falsch</span></h3>
-          <ol class="corrections">
-            <li>Dienstpflicht: <strong>Art. 59 BV</strong>, nicht Art. 13 BV (dort: Privatsphäre).</li>
-            <li>Frauen-Staffel nach <strong>Jahrgang</strong>, nicht nach Kalenderjahr (SchlB AHV 21 lit. a).</li>
-            <li>Witwen-/Witwerrente: <strong>Art. 23, 24 AHVG</strong> und Art. 46 AHVV — nicht Art. 32 AHVV.</li>
-            <li>AHV kennt <strong>kein Splitting</strong>, nur den 150%-Plafond (Art. 35 AHVG).</li>
-            <li>Vaterschaftsentschädigung: <strong>Art. 16i ff. EOG</strong>, nicht Art. 16g EOG.</li>
-            <li>Entführung: <strong>Art. 183 StGB</strong>, nicht Art. 186; Wortlaut seit 1982 geschlechtsneutral.</li>
-            <li>Name: <strong>Art. 160 ZGB</strong>; ein Art. 160a ZGB existiert nicht.</li>
-            <li>Schwangerschaftsschutz: <strong>Art. 35, 35a, 36 ArG</strong> (+ Art. 60 ff. ArGV 1), nicht OR 63–70.</li>
-            <li>«SESTAL»: Abkürzung und Erlass <strong>nicht gefunden</strong>.</li>
-          </ol>
-        </div>
-      </div>
+      <ol class="toc">
+        <li>
+          <a href="#folie-3">
+            <span class="toc__num">01</span>
+            <span class="toc__text">
+              <span class="toc__title">Militär &amp; Sicherheit</span>
+              <span class="toc__hint">Dienstpflicht und Zivilschutz</span>
+            </span>
+            <span class="toc__slide">Folie 03</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-4">
+            <span class="toc__num">02</span>
+            <span class="toc__text">
+              <span class="toc__title">AHV inkl. Übergangsstaffel nach Jahrgang</span>
+              <span class="toc__hint">Referenzalter 65 und Staffel bis 2029</span>
+            </span>
+            <span class="toc__slide">Folie 04</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-5">
+            <span class="toc__num">03</span>
+            <span class="toc__text">
+              <span class="toc__title">Witwen-/Witwerrente</span>
+              <span class="toc__hint">Art. 24 Abs. 1 AHVG als echter Unterschied</span>
+            </span>
+            <span class="toc__slide">Folie 05</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-6">
+            <span class="toc__num">04</span>
+            <span class="toc__text">
+              <span class="toc__title">2. Säule</span>
+              <span class="toc__hint">BVG-Referenzalter folgt der AHV</span>
+            </span>
+            <span class="toc__slide">Folie 06</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-7">
+            <span class="toc__num">05</span>
+            <span class="toc__text">
+              <span class="toc__title">Elternentschädigung EO</span>
+              <span class="toc__hint">98 vs. 14 Taggelder</span>
+            </span>
+            <span class="toc__slide">Folie 07</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-8">
+            <span class="toc__num">06</span>
+            <span class="toc__text">
+              <span class="toc__title">Arbeitsrecht OR</span>
+              <span class="toc__hint">Mutterschutz, Nachtarbeit, Art. 329f/g OR</span>
+            </span>
+            <span class="toc__slide">Folie 08</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-9">
+            <span class="toc__num">07</span>
+            <span class="toc__text">
+              <span class="toc__title">Ehe &amp; Namen</span>
+              <span class="toc__hint">Art. 160 ZGB, kein Ehename kraft Gesetzes</span>
+            </span>
+            <span class="toc__slide">Folie 09</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-10">
+            <span class="toc__num">08</span>
+            <span class="toc__text">
+              <span class="toc__title">Strafrecht</span>
+              <span class="toc__hint">Art. 124 und Art. 190 StGB</span>
+            </span>
+            <span class="toc__slide">Folie 10</span>
+          </a>
+        </li>
+        <li>
+          <a href="#folie-11">
+            <span class="toc__num">09</span>
+            <span class="toc__text">
+              <span class="toc__title">Steuern</span>
+              <span class="toc__hint">Zivilstand, nicht Geschlecht</span>
+            </span>
+            <span class="toc__slide">Folie 11</span>
+          </a>
+        </li>
+      </ol>
 
       <footer class="slide__foot">
-        <span>Neun Korrekturen, Details und Normzitate in der Recherche</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+        <span>Neun Themen · direkt zur Folie</span>
       </footer>
     </div>
   </section>
@@ -906,7 +842,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: BV (2026-03-08) · MG (2026-06-01) · EOG (2026-06-01)</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -944,7 +879,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: AHVG (2026-01-01) · AHVV · ELG</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -984,7 +918,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: AHVG · AHVV</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -1018,7 +951,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: BVG (2025-01-01)</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -1067,7 +999,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: EOG (2026-06-01)</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -1099,7 +1030,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: ArG · ArGV 1 (2024-09-01) · OR (2026-10-01)</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -1136,7 +1066,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: ZGB (2026-07-01)</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -1169,7 +1098,6 @@
 
       <footer class="slide__foot">
         <span>Fedlex: StGB (2026-11-01)</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
@@ -1205,197 +1133,10 @@
 
       <footer class="slide__foot">
         <span>Fedlex: DBG (2026-09-02)</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
       </footer>
     </div>
   </section>
 
-  <!-- 12 Offene Punkte -->
-  <section class="slide" id="folie-12" aria-label="Offene Punkte">
-    <div class="slide__inner">
-      <header class="slide__head">
-        <p class="kicker">Offene Punkte · kein Faktum</p>
-        <span class="slide__num">12</span>
-      </header>
-      <h2>Was diese Recherche nicht klärt</h2>
-
-      <div class="notice"><strong>Offen — keine Tatsachenbehauptung.</strong> Die folgenden Punkte sind Prüfaufträge, keine Feststellungen.</div>
-
-      <div class="cols">
-        <ol class="openlist">
-          <li><strong>Zivilschutzpflicht (BZG, SR 520.1).</strong> Art. 3: Wortlaut nicht geprüft (Fedlex nur PDF). Zu klären: ob die Pflicht nur Männer trifft und wie Freiwillige behandelt werden.</li>
-          <li><strong>MSVG (SR 831.8).</strong> Der Erlass wird ohne In-Kraft-Status geführt. Zu klären, ob er formell aufgehoben wurde oder nie vollzogen ist.</li>
-          <li><strong>Sextourismus 2024.</strong> Im StGB (Fassung 2026-11-01) keine entsprechende Neuregelung gefunden. Zu prüfen: Verwechslung mit Art. 5 Abs. 1 lit. c StGB (Auslandtaten)?</li>
-          <li><strong>Namensrechtsrevision 2025.</strong> Im ZGB (Fassung 2026-07-01) nicht nachweisbar. Zu prüfen, ob eine solche Revision beschlossen, aber noch nicht in Kraft ist.</li>
-          <li><strong>ELG (SR 831.30).</strong> Referenzalter-Bezug und allfällige Zusatzleistungen nicht im Detail geprüft.</li>
-        </ol>
-        <ol class="openlist" start="6">
-          <li><strong>BüG (SR 141.0).</strong> Keine geschlechtsbezogene Norm gefunden, Prüfung aber nicht abschliessend.</li>
-          <li><strong>Nachtarbeitsverbot für Frauen</strong> in der ArGV 1 (Kapitel 4, Art. 47–59): Zeitpunkt der Aufhebung nicht verifiziert.</li>
-          <li><strong>«SESTAL».</strong> Abkürzung und Erlass nicht auffindbar; Angabe möglicherweise falsch.</li>
-          <li><strong>Hängige Revisionsvorhaben</strong> (Witwenrente, Individualbesteuerung, Betreuungsurlaub) nicht recherchiert. Für 2026 nicht Teil der geltenden Unterschiede, können sie aber verändern.</li>
-        </ol>
-      </div>
-
-      <p class="caption" style="margin-top:1rem;">Nicht abschliessend geprüft: RTVG — kein Geschlechtsbezug bekannt, das Gebiet bleibt offen.</p>
-
-      <footer class="slide__foot">
-        <span>Prüfaufträge, keine Feststellungen</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
-      </footer>
-    </div>
-  </section>
-
-  <!-- 13 Weitere Pages -->
-  <section class="slide" id="folie-13" aria-label="Weitere GitHub Pages">
-    <div class="slide__inner">
-      <header class="slide__head">
-        <p class="kicker">Weitere Pages · Übersicht</p>
-        <span class="slide__num">13</span>
-      </header>
-      <h2>Weitere GitHub Pages</h2>
-      <p class="lead">Sortiert nach letzter Aktualisierung — neueste zuerst.</p>
-
-      <ul class="pagelist">
-        <li class="pagelist__item">
-          <span class="pagelist__num">01</span>
-          <div>
-            <a class="pagelist__name" href="https://bobcat7849.github.io/market-signals/">market-signals</a>
-            <span class="pagelist__url">bobcat7849.github.io/market-signals/</span>
-          </div>
-          <time datetime="2026-12-12">12.12.2026</time>
-        </li>
-        <li class="pagelist__item">
-          <span class="pagelist__num">02</span>
-          <div>
-            <a class="pagelist__name" href="https://bobcat7849.github.io/wirtschaft-de-ch/">wirtschaft-de-ch</a>
-            <span class="pagelist__url">bobcat7849.github.io/wirtschaft-de-ch/</span>
-          </div>
-          <time datetime="2026-12-07">07.12.2026</time>
-        </li>
-        <li class="pagelist__item">
-          <span class="pagelist__num">03</span>
-          <div>
-            <a class="pagelist__name" href="https://bobcat7849.github.io/steuer-schweiz/">steuer-schweiz</a>
-            <span class="pagelist__url">bobcat7849.github.io/steuer-schweiz/</span>
-          </div>
-          <time datetime="2026-12-03">03.12.2026</time>
-        </li>
-        <li class="pagelist__item">
-          <span class="pagelist__num">04</span>
-          <div>
-            <a class="pagelist__name" href="https://bobcat7849.github.io/klima-okr/">klima-okr</a>
-            <span class="pagelist__url">bobcat7849.github.io/klima-okr/</span>
-          </div>
-          <time datetime="2026-12-02">02.12.2026</time>
-        </li>
-        <li class="pagelist__item">
-          <span class="pagelist__num">05</span>
-          <div>
-            <a class="pagelist__name" href="https://bobcat7849.github.io/bund-finanzfluss/">bund-finanzfluss</a>
-            <span class="pagelist__url">bobcat7849.github.io/bund-finanzfluss/</span>
-          </div>
-          <time datetime="2026-12-02">02.12.2026</time>
-        </li>
-        <li class="pagelist__item">
-          <span class="pagelist__num">06</span>
-          <div>
-            <a class="pagelist__name" href="https://bobcat7849.github.io/strommix-ch/">strommix-ch</a>
-            <span class="pagelist__url">bobcat7849.github.io/strommix-ch/</span>
-          </div>
-          <time datetime="2026-12-02">02.12.2026</time>
-        </li>
-        <li class="pagelist__item">
-          <span class="pagelist__num">07</span>
-          <div>
-            <a class="pagelist__name" href="https://bobcat7849.github.io/ahv-simulation/">ahv-simulation</a>
-            <span class="pagelist__url">bobcat7849.github.io/ahv-simulation/</span>
-          </div>
-          <time datetime="2026-12-01">01.12.2026</time>
-        </li>
-      </ul>
-
-      <div class="pagelist__hub">
-        <span class="pagelist__num">↗</span>
-        <div>
-          <a class="pagelist__name" href="https://bobcat7849.github.io/">Übersicht über alle Pages</a>
-          <span class="pagelist__url">bobcat7849.github.io</span>
-        </div>
-        <time datetime="2026-12-12">12.12.2026</time>
-      </div>
-
-      <footer class="slide__foot">
-        <span>Neueste zuerst · Stand 2026-12</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
-      </footer>
-    </div>
-  </section>
-
-  <!-- 14 Quellen -->
-  <section class="slide" id="folie-14" aria-label="Quellen">
-    <div class="slide__inner">
-      <header class="slide__head">
-        <p class="kicker">Quellen · Fedlex</p>
-        <span class="slide__num">14</span>
-      </header>
-      <h2>Konsolidierte Fassungen</h2>
-      <p class="lead">Jede geprüfte Norm wurde im konsolidierten Erlasstext auf Fedlex kontrolliert; wo der Wortlaut nicht zugänglich war, steht «nicht geprüft». Sekundärliteratur, Blogs und Kanzleiseiten wurden nicht verwendet.</p>
-
-      <div class="sources">
-        <div class="source-group">
-          <h3>Verfassung, Militär, Erwerbsersatz</h3>
-          <ul>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/1999/404/de">BV — SR 101</a><span>Fassung 2026-03-08</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/1995/4093_4093_4093/de">MG — SR 510.10</a><span>Fassung 2026-06-01</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/1952/1021_1046_1050/de">EOG — SR 834.1</a><span>Fassung 2026-06-01</span></li>
-          </ul>
-        </div>
-
-        <div class="source-group">
-          <h3>Sozialversicherungen</h3>
-          <ul>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de">AHVG — SR 831.10</a><span>Fassung 2026-01-01</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de">AHVV — SR 831.101</a><span>konsolidierte Fassung</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de">BVG — SR 831.40</a><span>Fassung 2025-01-01</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/2007/804/de">ELG — SR 831.30</a><span>konsolidierte Fassung</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/1997/0308_cc/de">MSVG — SR 831.8</a><span>ohne In-Kraft-Status</span></li>
-          </ul>
-        </div>
-
-        <div class="source-group">
-          <h3>Arbeitsrecht</h3>
-          <ul>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/de">ArG — SR 822.11</a><span>konsolidierte Fassung</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/2000/243/de">ArGV 1</a><span>Fassung 2024-09-01</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de">OR — SR 220</a><span>Fassung 2026-10-01</span></li>
-          </ul>
-        </div>
-
-        <div class="source-group">
-          <h3>Zivil- und Strafrecht</h3>
-          <ul>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de">ZGB — SR 210</a><span>Fassung 2026-07-01</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de">StGB — SR 311.0</a><span>Fassung 2026-11-01</span></li>
-          </ul>
-        </div>
-
-        <div class="source-group">
-          <h3>Steuern und Bürgerrecht</h3>
-          <ul>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de">DBG — SR 642.11</a><span>Fassung 2026-09-02</span></li>
-            <li><a href="https://www.fedlex.admin.ch/eli/cc/2016/404/de">BüG — SR 141.0</a><span>konsolidierte Fassung</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <p class="research-link">Vollständige Recherche mit Normtext-Zitaten und Details: <a href="research/legal-gender-differences-switzerland.md">research/legal-gender-differences-switzerland.md</a></p>
-
-      <footer class="slide__foot">
-        <span>Stand: 2026-12 · Nur Bundesrecht</span>
-        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
-      </footer>
-    </div>
-  </section>
 </main>
 
 <nav class="controls" aria-label="Foliennavigation">
@@ -1403,7 +1144,7 @@
   <button type="button" id="next" aria-label="Weiter zur nächsten Folie">Weiter →</button>
 </nav>
 
-<div class="counter" id="counter" aria-hidden="true">1 / 14</div>
+<div class="counter" id="counter" aria-hidden="true">1 / 11</div>
 <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
 <script>
