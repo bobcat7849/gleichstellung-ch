@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gleichstellung CH — Gesetzliche Unterschiede zwischen Mann und Frau in der Schweiz</title>
+<meta name="description" content="Gleichstellung CH: Bundesrechtliche Unterschiede zwischen Mann und Frau in der Schweiz, Stand 2026-12. Geprüft auf Fedlex.">
+<meta name="color-scheme" content="light">
+<style>
+  :root {
+    --paper: #f4f1ea;
+    --paper-deep: #e9e3d6;
+    --card: #fffdf8;
+    --ink: #14171c;
+    --muted: #5b626d;
+    --line: #d3ccbd;
+    --red: #c8102e;
+    --red-deep: #8f0a20;
+    --amber: #8a5a00;
+    --pad: clamp(22px, 4.6vw, 64px);
+    --max: 1180px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(20, 23, 28, .032) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20, 23, 28, .032) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  ::selection { background: var(--red); color: #fff; }
+
+  a {
+    color: var(--red-deep);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  a:hover { color: var(--red); }
+
+  p { margin: 0 0 .65rem; }
+  p:last-child { margin-bottom: 0; }
+  strong { font-weight: 700; }
+
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100;
+    padding: .6rem 1rem;
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .skip:focus { left: 1rem; top: 1rem; }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .deck { position: relative; z-index: 1; }
+
+  .slide {
+    --pad: clamp(22px, 4.6vw, 64px);
+    position: relative;
+    display: none;
+    height: 100vh;
+    height: 100svh;
+    padding: var(--pad);
+    overflow-x: hidden;
+    overflow-y: auto;
+    background: var(--paper);
+    scrollbar-width: thin;
+  }
+
+  .slide.is-active {
+    display: flex;
+    flex-direction: column;
+    animation: slide-in .28s ease both;
+  }
+
+  @keyframes slide-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .slide.is-active { animation: none; }
+    .progress span { transition: none; }
+  }
+
+  .slide__inner {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    width: 100%;
+    max-width: var(--max);
+    min-height: calc(100vh - 2 * var(--pad));
+    min-height: calc(100svh - 2 * var(--pad));
+    margin: 0 auto;
+  }
+
+  .slide__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: clamp(1rem, 2.4vh, 1.8rem);
+    padding-bottom: .65rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .kicker {
+    margin: 0;
+    color: var(--red);
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+  }
+
+  .slide__num {
+    color: var(--muted);
+    font-size: .68rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .12em;
+  }
+
+  h1, h2, h3, .big {
+    font-family: "Arial Narrow", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  }
+
+  h2 {
+    max-width: 25ch;
+    margin: 0 0 clamp(.7rem, 1.6vh, 1.1rem);
+    font-size: clamp(1.65rem, 3.5vw, 2.65rem);
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -.025em;
+  }
+
+  .lead {
+    max-width: 80ch;
+    margin-bottom: 1rem;
+    font-size: clamp(.95rem, 1.2vw, 1.08rem);
+  }
+
+  .small { color: var(--muted); font-size: .8rem; }
+  .caption { margin: .45rem 0 1rem; color: var(--muted); font-size: .78rem; }
+
+  .slide__foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .4rem 1rem;
+    margin-top: auto;
+    padding-top: .75rem;
+    padding-bottom: 2.2rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .68rem;
+  }
+  .slide__foot a { color: var(--muted); }
+
+  /* Titelfolie */
+  .slide--title {
+    background:
+      radial-gradient(circle at 78% 22%, #fffdf8 0, rgba(255, 253, 248, 0) 42%),
+      linear-gradient(135deg, var(--paper) 0 62%, var(--paper-deep) 62% 100%);
+  }
+
+  .slide--title::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 10px;
+    background: var(--red);
+  }
+
+  .title-grid {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr);
+    gap: clamp(1.5rem, 5vw, 7rem);
+    align-items: center;
+  }
+
+  .title-copy h1 {
+    max-width: 15ch;
+    margin: .4rem 0 .9rem;
+    font-size: clamp(2.2rem, 5.4vw, 4.9rem);
+    font-weight: 800;
+    line-height: .96;
+    letter-spacing: -.045em;
+  }
+
+  .subtitle {
+    margin-bottom: 1.1rem;
+    color: var(--red);
+    font-size: clamp(1.1rem, 1.9vw, 1.5rem);
+    font-weight: 700;
+    letter-spacing: -.01em;
+  }
+
+  .title-note {
+    max-width: 58ch;
+    margin-top: .9rem;
+    color: var(--muted);
+    font-size: .82rem;
+    line-height: 1.42;
+  }
+
+  .title-hint {
+    margin-top: 1.6rem;
+    color: var(--muted);
+    font-size: .68rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+
+  .key {
+    display: inline-block;
+    margin-right: .35rem;
+    padding: .05rem .35rem;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+  }
+
+  .title-mark {
+    position: relative;
+    justify-self: end;
+    align-self: center;
+    width: min(30vw, 300px);
+    aspect-ratio: 1;
+    background: var(--red);
+    box-shadow: 18px 18px 0 var(--ink);
+  }
+
+  .title-mark::before,
+  .title-mark::after {
+    content: "";
+    position: absolute;
+    background: var(--paper);
+  }
+
+  .title-mark::before {
+    left: 39%;
+    top: 18%;
+    width: 22%;
+    height: 64%;
+  }
+
+  .title-mark::after {
+    left: 18%;
+    top: 39%;
+    width: 64%;
+    height: 22%;
+  }
+
+  /* Layout-Bausteine */
+  .cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1rem, 2.6vw, 2.2rem);
+    align-items: start;
+  }
+
+  .cols--wide { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); }
+  .cols--method { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); }
+  .cols--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  .stack { display: grid; gap: .75rem; align-content: start; }
+
+  .card {
+    padding: clamp(.7rem, 1.4vw, 1rem) clamp(.8rem, 1.6vw, 1.15rem);
+    border: 1px solid var(--line);
+    background: var(--card);
+  }
+
+  .card--accent { border-left: 4px solid var(--red); }
+  .card--warn { border-left: 4px solid var(--amber); background: #fbf7ec; }
+
+  .card h3 {
+    margin: 0 0 .4rem;
+    color: var(--red);
+    font-size: .68rem;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+  }
+
+  .card--warn h3 { color: var(--amber); }
+  .card p { font-size: .9rem; line-height: 1.42; }
+
+  .minihead {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem;
+    margin: 0 0 .55rem;
+    color: var(--muted);
+    font-size: .7rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+
+  .points {
+    display: grid;
+    gap: .62rem;
+    align-content: start;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .points li {
+    position: relative;
+    padding-left: 1.05rem;
+    font-size: .94rem;
+    line-height: 1.42;
+  }
+
+  .points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .55em;
+    width: .4rem;
+    height: .4rem;
+    background: var(--red);
+  }
+
+  .points--dense { gap: .5rem; }
+  .points--dense li { font-size: .86rem; }
+
+  .tag {
+    display: inline-block;
+    padding: .12rem .35rem;
+    border: 1px solid currentColor;
+    font-size: .56rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    vertical-align: .12em;
+    white-space: nowrap;
+  }
+
+  .tag--real { color: var(--red); }
+  .tag--open { color: var(--amber); }
+  .tag--none { color: var(--muted); }
+
+  .corrections {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .45rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: corr;
+  }
+
+  .corrections li {
+    position: relative;
+    padding: .5rem .55rem .5rem 2rem;
+    border: 1px solid var(--line);
+    background: var(--card);
+    font-size: .76rem;
+    line-height: 1.32;
+    counter-increment: corr;
+  }
+
+  .corrections li::before {
+    content: counter(corr, decimal-leading-zero);
+    position: absolute;
+    left: .5rem;
+    top: .5rem;
+    color: var(--red);
+    font-size: .68rem;
+    font-weight: 800;
+  }
+
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin-bottom: .5rem;
+    border: 1px solid var(--line);
+    background: var(--card);
+  }
+
+  .timeline > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: .35rem;
+    min-height: 5.2rem;
+    padding: .7rem .65rem .65rem;
+    border-right: 1px solid var(--line);
+  }
+
+  .timeline > div:last-child { border-right: 0; }
+
+  .timeline .year {
+    color: var(--muted);
+    font-size: .64rem;
+    letter-spacing: .09em;
+    line-height: 1.25;
+    text-transform: uppercase;
+  }
+
+  .timeline .age {
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    font-weight: 800;
+    letter-spacing: -.03em;
+    line-height: 1;
+  }
+
+  .timeline .last { background: var(--ink); color: var(--paper); }
+  .timeline .last .year { color: #b9bcc4; }
+  .timeline .last .age { color: #fff; }
+
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    margin-bottom: .9rem;
+    border: 1px solid var(--line);
+    background: var(--line);
+  }
+
+  .compare__item {
+    padding: clamp(.8rem, 1.6vw, 1.15rem);
+    background: var(--card);
+  }
+
+  .compare__label {
+    margin-bottom: .2rem;
+    color: var(--red);
+    font-size: .66rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+  }
+
+  .big {
+    margin: 0;
+    font-size: clamp(2.5rem, 5.4vw, 4.4rem);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: .95;
+    letter-spacing: -.06em;
+  }
+
+  .compare__unit {
+    margin: .1rem 0 .45rem;
+    color: var(--muted);
+    font-size: .72rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .compare__item .small { font-size: .78rem; line-height: 1.38; }
+
+  .openlist {
+    display: grid;
+    gap: .45rem;
+    margin: 0;
+    padding-left: 1.3rem;
+  }
+
+  .openlist li {
+    padding-left: .15rem;
+    font-size: .82rem;
+    line-height: 1.38;
+  }
+
+  .openlist li::marker { color: var(--red); font-weight: 800; }
+
+  .notice {
+    margin-bottom: .8rem;
+    padding: .6rem .8rem;
+    border: 1px solid #d9c9a4;
+    background: #fbf6e8;
+    font-size: .82rem;
+  }
+
+  .notice strong { color: var(--amber); }
+
+  .sources {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(.8rem, 2vw, 1.6rem);
+  }
+
+  .source-group h3 {
+    margin: 0 0 .4rem;
+    padding-bottom: .3rem;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .66rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+
+  .source-group ul {
+    display: grid;
+    gap: .35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .source-group li {
+    padding-bottom: .3rem;
+    border-bottom: 1px dotted var(--line);
+    font-size: .76rem;
+    line-height: 1.35;
+  }
+
+  .source-group li span {
+    display: block;
+    color: var(--muted);
+    font-size: .66rem;
+  }
+
+  .source-group a { font-weight: 700; text-decoration: none; }
+  .source-group a:hover { text-decoration: underline; }
+
+  .research-link {
+    margin-top: 1rem;
+    padding-top: .7rem;
+    border-top: 1px solid var(--line);
+    font-size: .8rem;
+  }
+
+  .pagelist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--line);
+  }
+
+  .pagelist__item,
+  .pagelist__hub {
+    display: grid;
+    grid-template-columns: 2.2rem minmax(0, 1fr) auto;
+    gap: .2rem 1rem;
+    align-items: baseline;
+    padding: .55rem .2rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .pagelist__item > div,
+  .pagelist__hub > div { min-width: 0; }
+
+  .pagelist__num {
+    color: var(--red);
+    font-size: .66rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .08em;
+  }
+
+  .pagelist__name {
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+  }
+
+  .pagelist__name:hover { text-decoration: underline; }
+
+  .pagelist__url {
+    display: block;
+    margin-top: .1rem;
+    color: var(--muted);
+    font-size: .7rem;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+
+  .pagelist time {
+    color: var(--muted);
+    font-size: .76rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .pagelist__hub {
+    margin-top: 1rem;
+    padding: .8rem .7rem;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--red);
+    background: var(--card);
+  }
+
+  .pagelist__hub .pagelist__num { color: var(--muted); }
+
+  /* Navigation */
+  .controls {
+    position: fixed;
+    left: clamp(10px, 2vw, 24px);
+    bottom: clamp(10px, 2vh, 18px);
+    z-index: 20;
+    display: flex;
+    gap: .3rem;
+  }
+
+  .controls button {
+    appearance: none;
+    padding: .5rem .6rem;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-size: .64rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .controls button:hover:not(:disabled) { border-color: var(--red); color: var(--red); }
+  .controls button:disabled { opacity: .35; cursor: default; }
+
+  .counter {
+    position: fixed;
+    right: clamp(10px, 2vw, 24px);
+    bottom: clamp(10px, 2vh, 18px);
+    z-index: 20;
+    padding: .35rem .5rem;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--muted);
+    font-size: .68rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .08em;
+  }
+
+  .progress {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 19;
+    height: 3px;
+    background: rgba(20, 23, 28, .08);
+  }
+
+  .progress span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--red);
+    transform: scaleX(.08);
+    transform-origin: left;
+    transition: transform .25s ease;
+  }
+
+  @media (max-width: 980px) {
+    .cols,
+    .cols--wide,
+    .cols--method,
+    .cols--3,
+    .sources { grid-template-columns: 1fr; }
+
+    .corrections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .title-grid { grid-template-columns: 1fr; }
+    .title-mark { justify-self: start; width: min(38vw, 210px); box-shadow: 10px 10px 0 var(--ink); }
+    .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .timeline > div { border-bottom: 1px solid var(--line); }
+    .compare { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 620px) {
+    .corrections { grid-template-columns: 1fr; }
+    .slide__foot { padding-bottom: 3.4rem; }
+    .controls button { padding: .45rem .5rem; }
+    .title-copy h1 { font-size: clamp(2rem, 10vw, 3rem); }
+  }
+
+  @media print {
+    @page { size: A4 landscape; margin: 10mm; }
+
+    html { font-size: 13px; scroll-behavior: auto; }
+    body { background: #fff !important; }
+    body::before,
+    .controls,
+    .counter,
+    .progress,
+    .skip,
+    .title-hint { display: none !important; }
+
+    .deck { display: block !important; }
+
+    .cols { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    .cols--wide { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr) !important; }
+    .cols--method { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr) !important; }
+    .cols--3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+    .corrections { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+    .title-grid { grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr) !important; }
+    .timeline { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+    .timeline > div { border-bottom: 0 !important; }
+    .compare { grid-template-columns: 1fr 1fr !important; }
+    .sources { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+
+    .slide,
+    .slide.is-active {
+      display: block !important;
+      height: auto !important;
+      min-height: 0 !important;
+      padding: 0 !important;
+      overflow: visible !important;
+      background: #fff !important;
+      break-after: page;
+      page-break-after: always;
+      animation: none !important;
+    }
+
+    .slide__inner {
+      display: block !important;
+    }
+
+    .slide:last-child { break-after: auto; page-break-after: auto; }
+
+    .slide__inner {
+      width: 100% !important;
+      max-width: none !important;
+      min-height: 0 !important;
+    }
+
+    .slide__foot {
+      margin-top: .4rem !important;
+      padding-bottom: 0 !important;
+    }
+
+    .slide--title { background: #fff !important; }
+    .slide--title::before { display: none; }
+    .title-mark { box-shadow: none !important; border: 1px solid #000; }
+    .title-mark::before,
+    .title-mark::after { background: #fff !important; }
+
+    h2 { font-size: 19pt; }
+    h1 { font-size: 28pt; }
+
+    .title-grid { gap: 36pt; }
+    .title-mark { width: 150pt; }
+    .title-copy .lead { font-size: 10pt; }
+    .title-note { margin-top: .5rem; font-size: 8pt; }
+
+    .sources { gap: .6rem; }
+    .source-group h3 { margin-bottom: .2rem; padding-bottom: .2rem; font-size: 6.5pt; }
+    .source-group ul { gap: .2rem; }
+    .source-group li { padding-bottom: .18rem; font-size: 7.2pt; line-height: 1.25; }
+    .source-group li span { font-size: 6.4pt; }
+    .research-link { margin-top: .5rem; padding-top: .4rem; font-size: 7.5pt; }
+
+    .card,
+    .corrections li,
+    .timeline,
+    .compare,
+    .compare__item { background: #fff !important; }
+
+    .timeline .last { background: #eee !important; color: #000 !important; }
+    .timeline .last .year,
+    .timeline .last .age { color: #000 !important; }
+
+    .tag { border-color: #000 !important; color: #000 !important; }
+    a { color: #000 !important; text-decoration: none !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#folie-1">Zum Inhalt springen</a>
+
+<main class="deck" id="deck" aria-label="Präsentation Gleichstellung CH: Gesetzliche Unterschiede zwischen Mann und Frau in der Schweiz">
+  <p class="sr-only" id="status" aria-live="polite"></p>
+
+  <!-- 01 Titelfolie -->
+  <section class="slide slide--title is-active" id="folie-1" aria-label="Titelfolie">
+    <div class="slide__inner">
+      <div class="title-grid">
+        <div class="title-copy">
+          <p class="kicker">Bundesrecht · geprüft auf Fedlex</p>
+          <h1>Gesetzliche Unterschiede zwischen Mann und Frau in der Schweiz</h1>
+          <p class="subtitle">Stand: 2026-12</p>
+          <p class="lead">Wo das Bundesrecht 2026 noch nach Geschlecht unterscheidet — und wo der Unterschied nur noch im Übergangsrecht steht.</p>
+          <p class="title-note"><strong>Rahmen:</strong> Art. 8 Abs. 3 BV verlangt rechtliche und tatsächliche Gleichstellung sowie gleichen Lohn für gleichwertige Arbeit — eine Programmnorm, kein subjektiver Leistungsanspruch.</p>
+          <p class="title-hint"><span class="key">→</span> Pfeiltasten, Klick oder Weiter</p>
+        </div>
+        <div class="title-mark" aria-hidden="true"></div>
+      </div>
+      <footer class="slide__foot">
+        <span>Gleichstellung CH · Bundesrecht · Fedlex · 14 Folien</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 02 Methode -->
+  <section class="slide" id="folie-2" aria-label="Methode und Abgrenzung">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Methode &amp; Abgrenzung</p>
+        <span class="slide__num">02</span>
+      </header>
+      <h2>So wurde geprüft — und was nicht</h2>
+
+      <div class="cols cols--method">
+        <div class="stack">
+          <div class="card card--accent">
+            <h3>Methode</h3>
+            <p>Jede Norm im konsolidierten Erlasstext auf Fedlex geprüft — Filestore-HTML, Abruf über den Fedlex-Datenendpunkt. Das Konsolidierungsdatum des gelesenen Textes steht bei jeder Quelle.</p>
+          </div>
+          <div class="card">
+            <h3>Quellen</h3>
+            <p>Nur Bundesrecht, nur Fedlex. Keine Sekundärliteratur, Blogs oder Kanzleiseiten. Wo der Wortlaut nicht zugänglich war: «nicht geprüft» statt Vermutung.</p>
+          </div>
+          <div class="card">
+            <h3>Abgrenzung &amp; Begriff</h3>
+            <p>Kantonales Recht (Steuertarife, Ergänzungsleistungen, Stipendien) knüpft häufig an den Zivilstand an — hier nur Hinweis. «Unterschied» = Norm, die ausdrücklich an das Geschlecht anknüpft oder faktisch nur ein Geschlecht trifft (z. B. Schwangerschaft).</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="minihead">Korrekturen am Auftrag <span class="tag tag--open">9 Angaben falsch</span></h3>
+          <ol class="corrections">
+            <li>Dienstpflicht: <strong>Art. 59 BV</strong>, nicht Art. 13 BV (dort: Privatsphäre).</li>
+            <li>Frauen-Staffel nach <strong>Jahrgang</strong>, nicht nach Kalenderjahr (SchlB AHV 21 lit. a).</li>
+            <li>Witwen-/Witwerrente: <strong>Art. 23, 24 AHVG</strong> und Art. 46 AHVV — nicht Art. 32 AHVV.</li>
+            <li>AHV kennt <strong>kein Splitting</strong>, nur den 150%-Plafond (Art. 35 AHVG).</li>
+            <li>Vaterschaftsentschädigung: <strong>Art. 16i ff. EOG</strong>, nicht Art. 16g EOG.</li>
+            <li>Entführung: <strong>Art. 183 StGB</strong>, nicht Art. 186; Wortlaut seit 1982 geschlechtsneutral.</li>
+            <li>Name: <strong>Art. 160 ZGB</strong>; ein Art. 160a ZGB existiert nicht.</li>
+            <li>Schwangerschaftsschutz: <strong>Art. 35, 35a, 36 ArG</strong> (+ Art. 60 ff. ArGV 1), nicht OR 63–70.</li>
+            <li>«SESTAL»: Abkürzung und Erlass <strong>nicht gefunden</strong>.</li>
+          </ol>
+        </div>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Neun Korrekturen, Details und Normzitate in der Recherche</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 03 Militär -->
+  <section class="slide" id="folie-3" aria-label="Militär und Sicherheit">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Militär &amp; Sicherheit · BV / MG / BZG</p>
+        <span class="slide__num">03</span>
+      </header>
+      <h2>Dienstpflicht: Männer ja, Frauen freiwillig</h2>
+
+      <div class="cols cols--wide">
+        <ul class="points">
+          <li><strong>Art. 59 Abs. 1–2 BV</strong> (SR 101): «Jeder Schweizer» ist militärdienstpflichtig; «für Schweizerinnen ist der Militärdienst freiwillig».</li>
+          <li><strong>Art. 2 MG</strong> (SR 510.10): «Jeder Schweizer ist militärdienstpflichtig.» Frauen sind nicht dienstpflichtig. Fassung 2010, seit 1.1.2011.</li>
+          <li><strong>Art. 3 MG</strong>: «Militärdienst der Schweizerin» — freiwillige Anmeldung; danach Stellungspflicht und bei Tauglichkeit Militärdienstpflicht, mit gleichen Rechten und Pflichten (Art. 3 Abs. 2 MG).</li>
+          <li><strong>Musterung / Stellung:</strong> von Gesetzes wegen nur Männer stellungspflichtig; Frauen erst nach freiwilliger Anmeldung.</li>
+          <li><strong>Erwerbsersatz:</strong> für Dienstleistende geschlechtsneutral formuliert (Art. 1 ff. EOG); die Dienstpflicht selbst ist es nicht.</li>
+        </ul>
+
+        <div class="stack">
+          <div class="card card--warn">
+            <h3>Zivilschutz <span class="tag tag--open">offen</span></h3>
+            <p><strong>BZG (SR 520.1):</strong> Schutzdienstpflicht nach verbreiteter Darstellung männerbezogen. Der Wortlaut wurde nicht geprüft — Fedlex führt das BZG nur als PDF, kein HTML.</p>
+          </div>
+          <div class="card">
+            <h3>Auf einen Blick</h3>
+            <p>Die Dienstpflicht ist der Unterschied. Der Erwerbsersatz für Dienstleistende ist geschlechtsneutral.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: BV (2026-03-08) · MG (2026-06-01) · EOG (2026-06-01)</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 04 AHV -->
+  <section class="slide" id="folie-4" aria-label="AHV und IV">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">AHV / IV · SR 831.10</p>
+        <span class="slide__num">04</span>
+      </header>
+      <h2>Referenzalter 65 für alle — die Staffel läuft aus</h2>
+      <p class="lead"><strong>Art. 21 Abs. 1 AHVG</strong> nennt seit 1.1.2024 nur noch «Personen, die das 65. Altersjahr vollendet haben». Der Geschlechtsunterschied steht nur noch im Übergangsrecht.</p>
+
+      <div class="timeline" aria-label="Referenzalter der Frauen nach Jahrgang">
+        <div><span class="year">1960 und früher</span><span class="age">64</span></div>
+        <div><span class="year">1961</span><span class="age">64 J. 3 M.</span></div>
+        <div><span class="year">1962</span><span class="age">64 J. 6 M.</span></div>
+        <div><span class="year">1963</span><span class="age">64 J. 9 M.</span></div>
+        <div class="last"><span class="year">ab 1964</span><span class="age">65</span></div>
+      </div>
+      <p class="caption">SchlB AHV 21 lit. a. Letzte betroffene Frauen erreichen 65 im Jahr 2029; danach läuft die Staffel aus.</p>
+
+      <div class="cols">
+        <ul class="points points--dense">
+          <li><strong>SchlB AHV 21 lit. c:</strong> eigene Kürzungssätze für Frauen beim Vorbezug, solange ein Vorbezug beim Inkrafttreten läuft — auslaufend.</li>
+          <li><strong>Art. 35 AHVG:</strong> Ehepaar-Plafond 150% des Höchstbetrags. Kein Splitting.</li>
+          <li><strong>13. AHV-Rente:</strong> seit 1.1.2026; nicht geschlechtsbezogen, wirkt über den Plafond auf Ehepaare.</li>
+        </ul>
+        <ul class="points points--dense">
+          <li><strong>IV (SR 831.20):</strong> keine geschlechtsbezogene Leistungsnorm gefunden.</li>
+          <li><strong>ELG (SR 831.30):</strong> Referenzalter folgt der AHV; die Frauen-Staffel wirkt übergangsweise. Im Detail nicht geprüft <span class="tag tag--open">offen</span>.</li>
+        </ul>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: AHVG (2026-01-01) · AHVV · ELG</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 05 Witwen-/Witwerrente -->
+  <section class="slide" id="folie-5" aria-label="Witwen- und Witwerrente">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Hinterlassenenrente · AHVG (SR 831.10) / AHVV</p>
+        <span class="slide__num">05</span>
+      </header>
+      <h2>Ein echter Restunterschied: Art. 24 Abs. 1 AHVG</h2>
+
+      <div class="cols cols--wide">
+        <ul class="points">
+          <li><strong>Art. 23 AHVG:</strong> Witwen- und Witwerrente nur, wenn im Zeitpunkt der Verwitwung Kinder vorhanden sind. Wortlaut geschlechtsneutral.</li>
+          <li><strong>Art. 24 Abs. 1 AHVG</strong> <span class="tag tag--real">echter Unterschied</span>: Nur Witwen erhalten zusätzlich eine Rente, wenn keine Kinder, aber 45. Altersjahr vollendet und mindestens 5 Jahre verheiratet.</li>
+          <li><strong>Art. 24 Abs. 2 AHVG:</strong> Witwerrente erlischt, wenn das letzte Kind 18 wird; für kinderlose Witwer entsteht nie ein Anspruch.</li>
+          <li><strong>Art. 46 AHVV</strong> (SR 831.101): Schwangere Witwe = Witwe mit Kind; Vaterschaftsvermutung bei Geburt innert 300 Tagen. Nur Frauen betroffen.</li>
+        </ul>
+
+        <div class="stack">
+          <div class="card card--accent">
+            <h3>In Kraft</h3>
+            <p>Art. 24 Abs. 1 AHVG ist 2026 in Kraft — ein echter Geschlechtsunterschied im Gesetzestext.</p>
+          </div>
+          <div class="card">
+            <h3>AHVV</h3>
+            <p>Art. 44–45 AHVV sind aufgehoben. Art. 46 AHVV regelt den Sonderfall der schwangeren Witwe.</p>
+          </div>
+          <div class="card card--warn">
+            <h3>Revision <span class="tag tag--open">nicht recherchiert</span></h3>
+            <p>Hängige Revisionsvorhaben zur Witwenrente sind nicht Teil dieser Prüfung; sie können den Unterschied verändern.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: AHVG · AHVV</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 06 2. Säule -->
+  <section class="slide" id="folie-6" aria-label="Berufliche Vorsorge">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Berufliche Vorsorge · SR 831.40</p>
+        <span class="slide__num">06</span>
+      </header>
+      <h2>Das BVG folgt der AHV — keine eigene Frauenregel</h2>
+
+      <div class="cols cols--3">
+        <div class="card card--accent">
+          <h3>Art. 13 Abs. 1 BVG</h3>
+          <p>«Das Referenzalter der beruflichen Vorsorge entspricht dem Referenzalter nach Artikel 21 Absatz 1 AHVG.» Damit gilt auch im BVG 65; die Frauen-Staffel folgt über das AHV-Übergangsrecht.</p>
+          <p class="small">In Kraft seit 1.1.2024 (AHV 21).</p>
+        </div>
+        <div class="card">
+          <h3>Art. 13 Abs. 2 BVG</h3>
+          <p>Vorbezug ab vollendetem 63. Altersjahr, Aufschub bis 70 — für beide Geschlechter gleich.</p>
+        </div>
+        <div class="card card--warn">
+          <h3>Witwerbeitrag <span class="tag tag--open">nicht gefunden</span></h3>
+          <p>Eine «Absenkung Pflichtbeitrag Witwer» ist im BVG nicht auffindbar.</p>
+        </div>
+      </div>
+
+      <p class="caption" style="margin-top:1rem;">BVG, konsolidierte Fassung 2025-01-01 (seither keine neue Konsolidierung).</p>
+
+      <footer class="slide__foot">
+        <span>Fedlex: BVG (2025-01-01)</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 07 EO -->
+  <section class="slide" id="folie-7" aria-label="Erwerbsersatz und Elternentschädigung">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Erwerbsersatz · SR 834.1</p>
+        <span class="slide__num">07</span>
+      </header>
+      <h2>98 vs. 14 Taggelder — der Unterschied bleibt</h2>
+
+      <div class="compare">
+        <div class="compare__item">
+          <p class="compare__label">Mutterschaft</p>
+          <p class="big">98</p>
+          <p class="compare__unit">Taggelder · 14 Wochen</p>
+          <p class="small">Art. 16b, 16d EOG: «Anspruchsberechtigt ist eine Frau»; 9 Monate versichert, davon 5 erwerbstätig; 80% des Erwerbseinkommens (Art. 16e/16f).</p>
+        </div>
+        <div class="compare__item">
+          <p class="compare__label">Anderer Elternteil</p>
+          <p class="big">14</p>
+          <p class="compare__unit">Taggelder · 2 Wochen</p>
+          <p class="small">Art. 16i, 16k EOG: «rechtlicher anderer Elternteil», nicht geschlechtsgebunden; seit 1.1.2024; 80%.</p>
+        </div>
+      </div>
+
+      <div class="cols">
+        <ul class="points points--dense">
+          <li><strong>Art. 16j EOG:</strong> Rahmenfrist 6 Monate; nicht übertragbar.</li>
+          <li><strong>Art. 16c bis EOG:</strong> Stirbt der andere Elternteil, erhält die Mutter 14 zusätzliche Taggelder (seit 1.1.2024).</li>
+          <li><strong>Art. 16n EOG:</strong> Betreuungsentschädigung bei schwer kranken Kindern — «Eltern», geschlechtsneutral.</li>
+        </ul>
+        <div class="stack">
+          <div class="card card--accent">
+            <h3>Verbleibender Unterschied</h3>
+            <p>14 Wochen nur für die Mutter (biologisch), 2 Wochen für den anderen Elternteil. Die Anspruchsberechtigung selbst ist seit 2024 geschlechtsneutral.</p>
+          </div>
+          <div class="card">
+            <h3>Terminologie &amp; Kuriosum</h3>
+            <p>Nicht mehr «Vaterschaftsentschädigung», sondern «Entschädigung des andern Elternteils» (Abschnitt III b EOG). Art. 16i Abs. 1 lit. d Ziff. 3 sagt weiterhin «im Betrieb der Ehefrau»; Art. 16b lit. c Ziff. 3 sagt «des Ehemanns oder der Ehefrau».</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: EOG (2026-06-01)</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 08 Arbeitsrecht -->
+  <section class="slide" id="folie-8" aria-label="Arbeitsrecht">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Arbeitsrecht · ArG / OR</p>
+        <span class="slide__num">08</span>
+      </header>
+      <h2>Mutterschutz ist Frauensache — Nachtarbeitsverbot aufgehoben</h2>
+
+      <div class="cols">
+        <ul class="points points--dense">
+          <li><strong>Art. 35 ArG</strong> (SR 822.11): Schwangere und stillende Mütter so beschäftigen, dass die Gesundheit von Mutter und Kind nicht beeinträchtigt wird; Lohnfortzahlung 80%, wenn bestimmte Arbeiten wegfallen. Fassung 2023-09-01.</li>
+          <li><strong>Art. 35a ArG:</strong> Kündigungsschutz bei Schwangerschaft und nach der Niederkunft; betrifft die Mutter. Wortlaut im Abruf nicht geprüft.</li>
+          <li><strong>Art. 36 ArG:</strong> «Arbeitnehmer mit Familienpflichten» — geschlechtsneutral (Kinder bis 15, Pflege Angehöriger).</li>
+          <li><strong>ArGV 1, 5. Kapitel «Sonderschutz von Frauen»</strong> (Art. 60 ff.): nur Mutterschutz — Arbeitszeit/Stillzeit, Beschäftigungserleichterung, gefährliche Arbeiten, Risikobeurteilung. Fassung 2024-09-01.</li>
+        </ul>
+
+        <ul class="points points--dense">
+          <li><strong>Nachtarbeit:</strong> kein generelles Verbot für Frauen gefunden. Das 4. Kapitel der ArGV 1 (Art. 47–59) ist aufgehoben; die Regeln zur Nachtarbeit (Art. 24 ff.) sind geschlechtsneutral. <span class="tag tag--open">Zeitpunkt offen</span></li>
+          <li><strong>Art. 329f OR</strong> (SR 220): Mutterschaftsurlaub mindestens 14 Wochen; Verlängerung bei Hospitalisierung; +2 Wochen bei Tod des anderen Elternteils. Fassung 2026-10-01.</li>
+          <li><strong>Art. 329g OR:</strong> «Urlaub des andern Elternteils» — 2 Wochen für den rechtlichen Vater oder die Mutter als rechtlichen anderen Elternteil; innerhalb 6 Monaten.</li>
+          <li><strong>OR 63–70:</strong> allgemeine Arbeitgeberpflichten, keine Geschlechtsbezüge.</li>
+        </ul>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: ArG · ArGV 1 (2024-09-01) · OR (2026-10-01)</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 09 Ehe und Namen -->
+  <section class="slide" id="folie-9" aria-label="Ehe- und Namensrecht">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Ehe- und Namensrecht · SR 210</p>
+        <span class="slide__num">09</span>
+      </header>
+      <h2>Kein Ehename kraft Gesetzes</h2>
+
+      <div class="cols cols--wide">
+        <ul class="points">
+          <li><strong>Art. 160 ZGB:</strong> «Jeder Ehegatte behält seinen Namen.» Verlobte können einen ihrer Ledignamen als gemeinsamen Familiennamen wählen. Kein Ehename kraft Gesetzes, keine Bevorzugung des Mannes. In Kraft seit 1.7.2022 (Ehe für alle).</li>
+          <li><strong>Art. 160 Abs. 3 ZGB:</strong> Behalten beide ihren Namen, bestimmen sie den Ledignamen der Kinder.</li>
+          <li><strong>Art. 160a ZGB</strong> existiert nicht — der konsolidierte Text springt von Art. 160 zu Art. 161.</li>
+          <li><strong>Art. 161 ZGB:</strong> Jeder Ehegatte behält sein Kantons- und Gemeindebürgerrecht (seit 1.1.2013).</li>
+          <li><strong>Art. 270a ZGB:</strong> Kind erhält den Ledignamen des sorgeberechtigten Elternteils; bei gemeinsamer Sorge Wahl durch die Eltern.</li>
+        </ul>
+
+        <div class="stack">
+          <div class="card card--accent">
+            <h3>Ergebnis</h3>
+            <p>Im Namensrecht besteht 2026 kein Geschlechtsunterschied mehr.</p>
+          </div>
+          <div class="card card--warn">
+            <h3>Revision 2025 <span class="tag tag--open">nicht gefunden</span></h3>
+            <p>Im konsolidierten Text (Fassung 2026-07-01) kein Beleg für eine Namensrechtsrevision per 1.1.2025; die Namensnormen tragen Fussnoten von 2011 und 2020.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: ZGB (2026-07-01)</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 10 Strafrecht -->
+  <section class="slide" id="folie-10" aria-label="Strafrecht">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Strafrecht · SR 311.0</p>
+        <span class="slide__num">10</span>
+      </header>
+      <h2>Vergewaltigung neutral — Art. 124 bleibt</h2>
+
+      <div class="cols">
+        <ul class="points points--dense">
+          <li><strong>Art. 190 StGB:</strong> Vergewaltigung. Die Formel «eine Person weiblichen Geschlechts» kommt im Erlass nicht mehr vor (0 Treffer). <span class="tag tag--none">angeglichen seit 1.7.2024</span> (BG 16.6.2023, AS 2024 27).</li>
+          <li><strong>Art. 124 StGB</strong> <span class="tag tag--real">echter Unterschied</span>: Verstümmelung weiblicher Genitalien — Tatobjekt ist ausschliesslich der weibliche Körper; die männliche Zirkumzision ist nicht erfasst.</li>
+          <li><strong>Art. 119/120 StGB:</strong> Schwangerschaftsabbruch — Fristenlösung 12 Wochen auf schriftliches Verlangen der schwangeren Frau; nur Frauen betroffen.</li>
+          <li><strong>Art. 183 StGB:</strong> Freiheitsberaubung und Entführung — «wer jemanden … entführt»; geschlechtsneutral (Fassung 1982). <span class="tag tag--none">nicht Art. 186</span></li>
+          <li><strong>Art. 186 StGB:</strong> Hausfriedensbruch — kein Geschlechtsbezug.</li>
+        </ul>
+
+        <ul class="points points--dense">
+          <li><strong>Art. 181a StGB:</strong> Zwangsheirat — «wer jemanden … nötigt»; geschlechtsneutral, auch im Ausland strafbar (seit 1.7.2013).</li>
+          <li><strong>Art. 198 StGB:</strong> Sexuelle Belästigung — geschlechtsneutral formuliert; Fassung seit 1.7.2024.</li>
+          <li><strong>Art. 195/196 StGB:</strong> Förderung der Prostitution, sexuelle Handlungen mit Minderjährigen gegen Entgelt — geschlechtsneutral.</li>
+          <li><strong>Sextourismus-Kriminalisierung 2024:</strong> in dieser Form nicht gefunden. <span class="tag tag--open">offen</span></li>
+        </ul>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: StGB (2026-11-01)</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 11 Steuern -->
+  <section class="slide" id="folie-11" aria-label="Steuerrecht">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Steuerrecht · SR 642.11</p>
+        <span class="slide__num">11</span>
+      </header>
+      <h2>Der Unterschied heisst Zivilstand, nicht Geschlecht</h2>
+
+      <div class="cols cols--wide">
+        <ul class="points">
+          <li><strong>DBG:</strong> 0 Treffer für «Mann»/«Frau», 35 Treffer für «Ehegatten». Keine geschlechtsbezogene Norm.</li>
+          <li>Die Unterscheidung läuft über den <strong>Zivilstand</strong>: gemeinsame Veranlagung; Art. 9 DBG rechnet das Einkommen der Ehegatten zusammen.</li>
+          <li><strong>Doppelverdiener / «Heiratsstrafe»:</strong> betrifft Verheiratete gegenüber Unverheirateten, beide Geschlechter gleich. Politisches Thema, keine Geschlechtsnorm.</li>
+          <li><strong>Kantonale Tarife</strong> knüpfen häufig an den Zivilstand an — Abgrenzung: nur Hinweis, nicht Teil dieser Bundesrechts-Prüfung.</li>
+        </ul>
+
+        <div class="stack">
+          <div class="card card--accent">
+            <h3>Fassung</h3>
+            <p>DBG, konsolidierte Fassung 2026-09-02.</p>
+          </div>
+          <div class="card card--warn">
+            <h3>«SESTAL» <span class="tag tag--open">nicht gefunden</span></h3>
+            <p>«Berufskosten-Pauschale verheiratete Frau (SESTAL)»: Abkürzung und Erlass nicht auffindbar.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Fedlex: DBG (2026-09-02)</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 12 Offene Punkte -->
+  <section class="slide" id="folie-12" aria-label="Offene Punkte">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Offene Punkte · kein Faktum</p>
+        <span class="slide__num">12</span>
+      </header>
+      <h2>Was diese Recherche nicht klärt</h2>
+
+      <div class="notice"><strong>Offen — keine Tatsachenbehauptung.</strong> Die folgenden Punkte sind Prüfaufträge, keine Feststellungen.</div>
+
+      <div class="cols">
+        <ol class="openlist">
+          <li><strong>Zivilschutzpflicht (BZG, SR 520.1).</strong> Art. 3: Wortlaut nicht geprüft (Fedlex nur PDF). Zu klären: ob die Pflicht nur Männer trifft und wie Freiwillige behandelt werden.</li>
+          <li><strong>MSVG (SR 831.8).</strong> Der Erlass wird ohne In-Kraft-Status geführt. Zu klären, ob er formell aufgehoben wurde oder nie vollzogen ist.</li>
+          <li><strong>Sextourismus 2024.</strong> Im StGB (Fassung 2026-11-01) keine entsprechende Neuregelung gefunden. Zu prüfen: Verwechslung mit Art. 5 Abs. 1 lit. c StGB (Auslandtaten)?</li>
+          <li><strong>Namensrechtsrevision 2025.</strong> Im ZGB (Fassung 2026-07-01) nicht nachweisbar. Zu prüfen, ob eine solche Revision beschlossen, aber noch nicht in Kraft ist.</li>
+          <li><strong>ELG (SR 831.30).</strong> Referenzalter-Bezug und allfällige Zusatzleistungen nicht im Detail geprüft.</li>
+        </ol>
+        <ol class="openlist" start="6">
+          <li><strong>BüG (SR 141.0).</strong> Keine geschlechtsbezogene Norm gefunden, Prüfung aber nicht abschliessend.</li>
+          <li><strong>Nachtarbeitsverbot für Frauen</strong> in der ArGV 1 (Kapitel 4, Art. 47–59): Zeitpunkt der Aufhebung nicht verifiziert.</li>
+          <li><strong>«SESTAL».</strong> Abkürzung und Erlass nicht auffindbar; Angabe möglicherweise falsch.</li>
+          <li><strong>Hängige Revisionsvorhaben</strong> (Witwenrente, Individualbesteuerung, Betreuungsurlaub) nicht recherchiert. Für 2026 nicht Teil der geltenden Unterschiede, können sie aber verändern.</li>
+        </ol>
+      </div>
+
+      <p class="caption" style="margin-top:1rem;">Nicht abschliessend geprüft: RTVG — kein Geschlechtsbezug bekannt, das Gebiet bleibt offen.</p>
+
+      <footer class="slide__foot">
+        <span>Prüfaufträge, keine Feststellungen</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 13 Weitere Pages -->
+  <section class="slide" id="folie-13" aria-label="Weitere GitHub Pages">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Weitere Pages · Übersicht</p>
+        <span class="slide__num">13</span>
+      </header>
+      <h2>Weitere GitHub Pages</h2>
+      <p class="lead">Sortiert nach letzter Aktualisierung — neueste zuerst.</p>
+
+      <ul class="pagelist">
+        <li class="pagelist__item">
+          <span class="pagelist__num">01</span>
+          <div>
+            <a class="pagelist__name" href="https://bobcat7849.github.io/market-signals/">market-signals</a>
+            <span class="pagelist__url">bobcat7849.github.io/market-signals/</span>
+          </div>
+          <time datetime="2026-12-12">12.12.2026</time>
+        </li>
+        <li class="pagelist__item">
+          <span class="pagelist__num">02</span>
+          <div>
+            <a class="pagelist__name" href="https://bobcat7849.github.io/wirtschaft-de-ch/">wirtschaft-de-ch</a>
+            <span class="pagelist__url">bobcat7849.github.io/wirtschaft-de-ch/</span>
+          </div>
+          <time datetime="2026-12-07">07.12.2026</time>
+        </li>
+        <li class="pagelist__item">
+          <span class="pagelist__num">03</span>
+          <div>
+            <a class="pagelist__name" href="https://bobcat7849.github.io/steuer-schweiz/">steuer-schweiz</a>
+            <span class="pagelist__url">bobcat7849.github.io/steuer-schweiz/</span>
+          </div>
+          <time datetime="2026-12-03">03.12.2026</time>
+        </li>
+        <li class="pagelist__item">
+          <span class="pagelist__num">04</span>
+          <div>
+            <a class="pagelist__name" href="https://bobcat7849.github.io/klima-okr/">klima-okr</a>
+            <span class="pagelist__url">bobcat7849.github.io/klima-okr/</span>
+          </div>
+          <time datetime="2026-12-02">02.12.2026</time>
+        </li>
+        <li class="pagelist__item">
+          <span class="pagelist__num">05</span>
+          <div>
+            <a class="pagelist__name" href="https://bobcat7849.github.io/bund-finanzfluss/">bund-finanzfluss</a>
+            <span class="pagelist__url">bobcat7849.github.io/bund-finanzfluss/</span>
+          </div>
+          <time datetime="2026-12-02">02.12.2026</time>
+        </li>
+        <li class="pagelist__item">
+          <span class="pagelist__num">06</span>
+          <div>
+            <a class="pagelist__name" href="https://bobcat7849.github.io/strommix-ch/">strommix-ch</a>
+            <span class="pagelist__url">bobcat7849.github.io/strommix-ch/</span>
+          </div>
+          <time datetime="2026-12-02">02.12.2026</time>
+        </li>
+        <li class="pagelist__item">
+          <span class="pagelist__num">07</span>
+          <div>
+            <a class="pagelist__name" href="https://bobcat7849.github.io/ahv-simulation/">ahv-simulation</a>
+            <span class="pagelist__url">bobcat7849.github.io/ahv-simulation/</span>
+          </div>
+          <time datetime="2026-12-01">01.12.2026</time>
+        </li>
+      </ul>
+
+      <div class="pagelist__hub">
+        <span class="pagelist__num">↗</span>
+        <div>
+          <a class="pagelist__name" href="https://bobcat7849.github.io/">Übersicht über alle Pages</a>
+          <span class="pagelist__url">bobcat7849.github.io</span>
+        </div>
+        <time datetime="2026-12-12">12.12.2026</time>
+      </div>
+
+      <footer class="slide__foot">
+        <span>Neueste zuerst · Stand 2026-12</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 14 Quellen -->
+  <section class="slide" id="folie-14" aria-label="Quellen">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Quellen · Fedlex</p>
+        <span class="slide__num">14</span>
+      </header>
+      <h2>Konsolidierte Fassungen</h2>
+      <p class="lead">Jede geprüfte Norm wurde im konsolidierten Erlasstext auf Fedlex kontrolliert; wo der Wortlaut nicht zugänglich war, steht «nicht geprüft». Sekundärliteratur, Blogs und Kanzleiseiten wurden nicht verwendet.</p>
+
+      <div class="sources">
+        <div class="source-group">
+          <h3>Verfassung, Militär, Erwerbsersatz</h3>
+          <ul>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/1999/404/de">BV — SR 101</a><span>Fassung 2026-03-08</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/1995/4093_4093_4093/de">MG — SR 510.10</a><span>Fassung 2026-06-01</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/1952/1021_1046_1050/de">EOG — SR 834.1</a><span>Fassung 2026-06-01</span></li>
+          </ul>
+        </div>
+
+        <div class="source-group">
+          <h3>Sozialversicherungen</h3>
+          <ul>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de">AHVG — SR 831.10</a><span>Fassung 2026-01-01</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de">AHVV — SR 831.101</a><span>konsolidierte Fassung</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de">BVG — SR 831.40</a><span>Fassung 2025-01-01</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/2007/804/de">ELG — SR 831.30</a><span>konsolidierte Fassung</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/1997/0308_cc/de">MSVG — SR 831.8</a><span>ohne In-Kraft-Status</span></li>
+          </ul>
+        </div>
+
+        <div class="source-group">
+          <h3>Arbeitsrecht</h3>
+          <ul>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/de">ArG — SR 822.11</a><span>konsolidierte Fassung</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/2000/243/de">ArGV 1</a><span>Fassung 2024-09-01</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de">OR — SR 220</a><span>Fassung 2026-10-01</span></li>
+          </ul>
+        </div>
+
+        <div class="source-group">
+          <h3>Zivil- und Strafrecht</h3>
+          <ul>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de">ZGB — SR 210</a><span>Fassung 2026-07-01</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de">StGB — SR 311.0</a><span>Fassung 2026-11-01</span></li>
+          </ul>
+        </div>
+
+        <div class="source-group">
+          <h3>Steuern und Bürgerrecht</h3>
+          <ul>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de">DBG — SR 642.11</a><span>Fassung 2026-09-02</span></li>
+            <li><a href="https://www.fedlex.admin.ch/eli/cc/2016/404/de">BüG — SR 141.0</a><span>konsolidierte Fassung</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="research-link">Vollständige Recherche mit Normtext-Zitaten und Details: <a href="research/legal-gender-differences-switzerland.md">research/legal-gender-differences-switzerland.md</a></p>
+
+      <footer class="slide__foot">
+        <span>Stand: 2026-12 · Nur Bundesrecht</span>
+        <a href="research/legal-gender-differences-switzerland.md">Recherche</a>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<nav class="controls" aria-label="Foliennavigation">
+  <button type="button" id="prev" aria-label="Zurück zur vorherigen Folie">← Zurück</button>
+  <button type="button" id="next" aria-label="Weiter zur nächsten Folie">Weiter →</button>
+</nav>
+
+<div class="counter" id="counter" aria-hidden="true">1 / 14</div>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+<script>
+  (() => {
+    "use strict";
+
+    const slides = Array.from(document.querySelectorAll(".slide"));
+    const total = slides.length;
+    const counter = document.getElementById("counter");
+    const status = document.getElementById("status");
+    const progressBar = document.getElementById("progress-bar");
+    const prevButton = document.getElementById("prev");
+    const nextButton = document.getElementById("next");
+    const deck = document.getElementById("deck");
+    let index = 0;
+
+    function readHash() {
+      const match = window.location.hash.match(/^#folie-(\d+)$/);
+      if (!match) return 0;
+      const candidate = Number(match[1]) - 1;
+      return candidate >= 0 && candidate < total ? candidate : 0;
+    }
+
+    function show(candidate, updateHash = true) {
+      index = Math.max(0, Math.min(total - 1, candidate));
+
+      slides.forEach((slide, i) => {
+        const active = i === index;
+        slide.classList.toggle("is-active", active);
+        slide.setAttribute("aria-hidden", String(!active));
+      });
+
+      counter.textContent = `${index + 1} / ${total}`;
+      progressBar.style.transform = `scaleX(${(index + 1) / total})`;
+      prevButton.disabled = index === 0;
+      nextButton.disabled = index === total - 1;
+
+      const label = slides[index].getAttribute("aria-label") || `Folie ${index + 1}`;
+      status.textContent = `Folie ${index + 1} von ${total}: ${label}`;
+
+      if (updateHash) {
+        history.replaceState(null, "", `#folie-${index + 1}`);
+      }
+    }
+
+    prevButton.addEventListener("click", () => show(index - 1));
+    nextButton.addEventListener("click", () => show(index + 1));
+
+    window.addEventListener("keydown", (event) => {
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
+
+      const target = event.target;
+      if (target instanceof Element && target.closest("a, button, input, textarea, select")) return;
+
+      switch (event.key) {
+        case "ArrowRight":
+        case "PageDown":
+        case " ":
+          event.preventDefault();
+          show(index + 1);
+          break;
+        case "ArrowLeft":
+        case "PageUp":
+          event.preventDefault();
+          show(index - 1);
+          break;
+        case "Home":
+          event.preventDefault();
+          show(0);
+          break;
+        case "End":
+          event.preventDefault();
+          show(total - 1);
+          break;
+      }
+    });
+
+    deck.addEventListener("click", (event) => {
+      if (event.target instanceof Element && event.target.closest("a, button")) return;
+      if (window.getSelection()?.toString()) return;
+
+      if (event.clientX < window.innerWidth * 0.22) {
+        show(index - 1);
+      } else {
+        show(index + 1);
+      }
+    });
+
+    let touchStartX = null;
+    deck.addEventListener("touchstart", (event) => {
+      touchStartX = event.changedTouches[0].clientX;
+    }, { passive: true });
+
+    deck.addEventListener("touchend", (event) => {
+      if (touchStartX === null) return;
+      const deltaX = event.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(deltaX) > 50) {
+        show(index + (deltaX < 0 ? 1 : -1));
+      }
+      touchStartX = null;
+    }, { passive: true });
+
+    window.addEventListener("hashchange", () => {
+      show(readHash(), false);
+    });
+
+    show(readHash(), false);
+  })();
+</script>
+</body>
+</html>
