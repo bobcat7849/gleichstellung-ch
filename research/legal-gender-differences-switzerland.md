@@ -41,20 +41,39 @@ Neun Angaben im Auftrag treffen nach Prüfung der konsolidierten Texte nicht zu:
 
 **Quellen:** BV, konsolidierte Fassung 2026-03-08 — https://www.fedlex.admin.ch/eli/cc/1999/404/de
 
-## 2. Militär und Zivilschutz
+## 2. Militär
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
 | [Art. 2 MG](https://www.fedlex.admin.ch/eli/cc/1995/4093_4093_4093/de#art_2) (SR 510.10) | «Jeder Schweizer ist militärdienstpflichtig.» Frauen sind nicht dienstpflichtig. | In Kraft (Fassung 2010, seit 1.1.2011) |
 | [Art. 3 MG](https://www.fedlex.admin.ch/eli/cc/1995/4093_4093_4093/de#art_3) | «Militärdienst der Schweizerin»: freiwillige Anmeldung; danach wird sie stellungs- und bei Tauglichkeit militärdienstpflichtig, mit gleichen Rechten und Pflichten. | In Kraft |
 | Musterung / Stellungspflicht | Nur Männer sind von Gesetzes wegen stellungspflichtig; Frauen erst nach freiwilliger Anmeldung (Art. 3 Abs. 2 MG). | In Kraft |
-| Zivilschutz (SR 520.1, BZG) | Schutzdienstpflicht ist nach verbreiteter Darstellung männerbezogen; der **Wortlaut wurde nicht geprüft** (Fedlex führt das BZG nur als PDF, kein HTML). | **offen** — siehe offene Punkte |
 | Erwerbsersatz für Dienstleistende | Geschlechtsneutral formuliert (Art. 1 ff. EOG); die Dienstpflicht selbst ist es nicht. | In Kraft |
 
 **Quellen:** MG, konsolidierte Fassung 2026-06-01 — https://www.fedlex.admin.ch/eli/cc/1995/4093_4093_4093/de ·
 EOG, Fassung 2026-06-01 — https://www.fedlex.admin.ch/eli/cc/1952/1021_1046_1050/de
 
-## 3. AHV / IV
+## 3. Zivilschutz
+
+| Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
+|---|---|---|
+| [Art. 29 Abs. 1 BZG](https://www.fedlex.admin.ch/eli/cc/2020/887/de#art_29) (SR 520.1) | «Schutzdienstpflichtig sind sämtliche **Männer** mit Schweizer Bürgerrecht, die für die Schutzdienstleistung tauglich sind.» Frauen sind nicht schutzdienstpflichtig. | In Kraft (BZG vom 20.12.2019, in Kraft seit 1.1.2021) |
+| [Art. 33 Abs. 1 lit. c BZG](https://www.fedlex.admin.ch/eli/cc/2020/887/de#art_33) | Frauen mit Schweizer Bürgerrecht können **freiwillig** Schutzdienst leisten (ab 18). Die Kantone entscheiden über die Aufnahme; es besteht kein Anspruch darauf. | In Kraft |
+| Art. 32 BZG | Für den Fall bewaffneter Konflikte kann der Bundesrat Personen, die nicht mehr militär- oder zivildienstpflichtig sind, zusätzlich der Schutzdienstpflicht unterstellen. | In Kraft; geschlechtsneutral |
+| [Art. 5 ZSV](https://www.fedlex.admin.ch/eli/cc/2020/888/de#art_5) (SR 520.11) | Medizinische Beurteilung der Schutzdiensttauglichkeit an der Rekrutierung: militärdienstuntaugliche Männer, Männer, die bei der Einbürgerung über 24 sind, sowie zugelassene Freiwillige. | In Kraft (ZSV vom 11.11.2020) |
+| Revision 2024–2026 | BG vom 21.3.2025 (AS 2025 703), in Kraft seit 1.1.2026, ändert nur Art. 29 Abs. 2 lit. b–d (Ausnahmen von der Dienstpflicht). **Keine Geschlechtsneutralisierung.** Auch die Konsolidierung 2027-01-01 lässt Art. 29 Abs. 1 unverändert. | bestätigt, unverändert |
+| Übergangsrecht | Die Übergangsbestimmungen des BZG betreffen Sirenen und Finanzierung, nicht die Dienstpflicht. | kein Übergangsrecht zur Geschlechterfrage |
+
+**Art. 2 BZG** regelt den Zweck des Bevölkerungsschutzes, nicht die Dienstpflicht — die Pflicht steht in
+Art. 29. **Achtung Erlassverwechslung:** Fedlex führt zwei BZG. Das alte Gesetz vom 4.10.2002
+(eli/cc/2003/620) ist seit 1.1.2021 ausser Kraft und liegt nur als PDF vor. Massgebend ist das BZG vom
+20.12.2019 (eli/cc/2020/887), in Kraft seit 1.1.2021.
+
+**Quellen:** BZG, konsolidierte Fassung 2026-01-01 —
+https://www.fedlex.admin.ch/eli/cc/2020/887/de · ZSV, Fassung 2026-01-01 —
+https://www.fedlex.admin.ch/eli/cc/2020/888/de
+
+## 4. AHV / IV
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
@@ -64,6 +83,7 @@ EOG, Fassung 2026-06-01 — https://www.fedlex.admin.ch/eli/cc/1952/1021_1046_10
 | [Art. 23 AHVG](https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de#art_23) | Witwen- **und** Witwerrente: Anspruch nur, wenn im Zeitpunkt der Verwitwung **Kinder** vorhanden sind. Wortlaut geschlechtsneutral. | In Kraft |
 | [Art. 24 Abs. 1 AHVG](https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de#art_24) | **Nur Witwen** erhalten zusätzlich eine Rente, wenn keine Kinder, aber 45. Altersjahr vollendet und mindestens 5 Jahre verheiratet. | **In Kraft — echter Unterschied** |
 | Art. 24 Abs. 2 AHVG | Witwerrente erlischt, wenn das letzte Kind 18 wird; für kinderlose Witwer entsteht nie ein Anspruch. | In Kraft |
+| Praxis nach EGMR-Urteil vom 11.10.2022 | Ausgleichskassen richten Witwern mit Kindern die Rente auch über das 18. Altersjahr des Kindes hinaus aus (ZAS-Weisung); der Gesetzestext blieb unverändert. Der Unterschied zu Art. 24 Abs. 1 AHVG besteht fort. | Praxisänderung; formelle Bereinigung hängig (siehe Anstehende Änderungen) |
 | [Art. 46 AHVV](https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_46) (SR 831.101) | Schwangere Witwe = Witwe mit Kind; Vaterschaftsvermutung bei Geburt innert 300 Tagen. Nur Frauen betroffen. | In Kraft (Art. 44–45 AHVV aufgehoben) |
 | [Art. 35 AHVG](https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de#art_35) | Ehepaar-Plafond: Summe beider Renten max. 150% des Höchstbetrags. **Kein Splitting.** | In Kraft |
 | 13. Altersrente | Zusatzrente für alle, nicht geschlechtsbezogen; wirkt über den Plafond auf Ehepaare. | In Kraft seit 1.1.2026 |
@@ -73,7 +93,7 @@ EOG, Fassung 2026-06-01 — https://www.fedlex.admin.ch/eli/cc/1952/1021_1046_10
 https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de · AHVV —
 https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de
 
-## 4. Berufliche Vorsorge (2. Säule)
+## 5. Berufliche Vorsorge (2. Säule)
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
@@ -84,16 +104,28 @@ https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de
 **Quellen:** BVG, konsolidierte Fassung 2025-01-01 (seither keine neue Konsolidierung) —
 https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de
 
-## 5. Ergänzungsleistungen (EL)
+## 6. Ergänzungsleistungen (EL)
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
-| ELG (SR 831.30) | Das EL-Referenzalter folgt dem AHV-Referenzalter; damit wirkt die Frauen-Staffel auch hier, jedoch nur übergangsweise. Keine geschlechtsspezifische Leistungsnorm gefunden. | In Kraft; **im Detail nicht geprüft** (offener Punkt) |
-| «Art. 41 AHVG» | Art. 41 AHVG ist keine EL-Norm; die EL sind im ELG geregelt. | Korrektur der Auftragsangabe |
+| ELG (SR 831.30) | **Keine Geschlechtsbezüge im ganzen Erlass**: 0 Treffer für «Mann», «Männer», «Frau», «Frauen». | In Kraft (Fassung 2026-01-01) |
+| [Art. 4 Abs. 1 lit. a ELG](https://www.fedlex.admin.ch/eli/cc/2007/804/de#art_4) | Anspruch, wenn eine AHV-Altersrente bezogen wird. | In Kraft |
+| Art. 4 Abs. 1 lit. abis ELG | Anspruch bei Witwen- oder Witwerrente, «solange sie das **Referenzalter nach Artikel 21 Absatz 1 AHVG** noch nicht erreicht haben». Damit wirkt die AHV-Frauenstaffel auch im ELG. | **Nur Übergangsrecht** (Jahrgänge 1961–1963) |
+| Art. 4 Abs. 1 lit. ater ELG | Verweis auf Art. 24b AHVG (Witwen-/Witwerrente anstelle der Altersrente). | In Kraft |
+| [Art. 9 Abs. 2 ELG](https://www.fedlex.admin.ch/eli/cc/2007/804/de#art_9) | «Die anerkannten Ausgaben sowie die anrechenbaren Einnahmen von **Ehegatten** … werden zusammengerechnet.» Zivilstandsbezug, nicht Geschlechtsbezug. | In Kraft |
+| Art. 9 Abs. 3 ELG | Getrennte Berechnung für jeden Ehegatten, wenn ein Ehegatte oder beide im Heim oder Spital leben. | In Kraft |
+| Art. 6 ELG «Mindestalter» | 18 Jahre — betrifft nur die Hilflosenentschädigung, **nicht** das Referenzalter. | In Kraft |
+| «Ausserordentliche Renten für Witwen/Witwer (Art. 9b ff.)» | **Existiert nicht.** Das ELG kennt keine ausserordentlichen Renten, und ein Art. 9b ist nicht vorhanden (Abfolge: Art. 9 → 9a → 10). | **nicht gefunden** |
+| «Art. 41 AHVG» | Art. 41 AHVG ist keine EL-Norm; die EL stehen im ELG. | Korrektur der Auftragsangabe |
 
-**Quellen:** ELG — https://www.fedlex.admin.ch/eli/cc/2007/804/de
+**Ergebnis:** Im ELG besteht kein Geschlechtsunterschied. Die einzige geschlechtsspezifische Wirkung ist
+mittelbar: Das Referenzalter der Frauen wirkt über Art. 4 Abs. 1 lit. abis ELG und Art. 21 AHVG, und
+zwar nur bis Jahrgang 1963.
 
-## 6. Erwerbsersatz: Mutterschaft und anderer Elternteil
+**Quellen:** ELG, konsolidierte Fassung 2026-01-01 —
+https://www.fedlex.admin.ch/eli/cc/2007/804/de
+
+## 7. Erwerbsersatz: Mutterschaft und anderer Elternteil
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
@@ -115,17 +147,19 @@ während Art. 16b lit. c Ziff. 3 «des Ehemanns oder der Ehefrau» sagt.
 **Quellen:** EOG, konsolidierte Fassung 2026-06-01 —
 https://www.fedlex.admin.ch/eli/cc/1952/1021_1046_1050/de
 
-## 7. Mutterschaftsversicherung (SR 831.8)
+## 8. Mutterschaftsversicherung (SR 831.8)
 
 | Rechtsgrundlage | Befund | Status 2026 |
 |---|---|---|
-| SR 831.8 = **MSVG**, «Bundesgesetz über die Mutterschaftsversicherung» ([eli/cc/1997/0308_cc](https://www.fedlex.admin.ch/eli/cc/1997/0308_cc/de)) | Der Erlass existiert. Fedlex führt ihn **ohne In-Kraft-Status** (`skipIndex = 1`, kein `inForceStatus`). Die Mutterschaftsversicherung wird heute über das EOG abgewickelt. | **nie vollzogen / Status unklar** — offener Punkt |
+| SR 831.8 = **MSVG**, «Bundesgesetz über die Mutterschaftsversicherung» ([eli/cc/1997/0308_cc](https://www.fedlex.admin.ch/eli/cc/1997/0308_cc/de)) | Fedlex führt nur den bibliografischen Eintrag: **kein Textfile** (weder HTML noch PDF), **kein In-Kraft-Status**, `skipIndex = 1`, `dateDocument 1998-12-18`. Wortlaut und Status sind damit nicht prüfbar. Die Mutterschaftsversicherung wird heute über das EOG abgewickelt. | **unverifizierbar** — offener Punkt |
 | «MUTV» | Eine Verordnung dieses Namens existiert nicht; die Abkürzung im Auftrag trifft nicht zu. | **nicht gefunden** |
 
-**Quellen:** Fedlex-Ressource https://fedlex.data.admin.ch/eli/cc/1997/0308_cc (Metadaten) ·
-EOG — siehe Kapitel 6
+**Metadatentrace:** Work und Expression sind vorhanden (Titel «Bundesgesetz über die Mutterschaftsversicherung (MSVG)», `dateDocument 1998-12-18`). Es fehlen aber `hasVersion` (leer), jede `isExemplifiedBy`-Manifestation (kein HTML, kein PDF), `inForceStatus` und `dateNoLongerInForce`; gesetzt ist nur `skipIndex = 1`. Daraus lässt sich **weder** «in Kraft» **noch** «aufgehoben» ableiten.
 
-## 8. Arbeitsrecht
+**Quellen:** Fedlex-Ressource https://fedlex.data.admin.ch/eli/cc/1997/0308_cc (Metadaten) ·
+EOG — siehe Kapitel 7
+
+## 9. Arbeitsrecht
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
@@ -133,7 +167,7 @@ EOG — siehe Kapitel 6
 | Art. 35a ArG | Kündigungsschutz bei Schwangerschaft und nach der Niederkunft; betrifft die Mutter. **Wortlaut im Abruf nicht geprüft.** | In Kraft |
 | [Art. 36 ArG](https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/de#art_36) | «Arbeitnehmer mit Familienpflichten» — geschlechtsneutral (Kinder bis 15, Pflege Angehöriger). | In Kraft |
 | ArGV 1, 5. Kapitel «Sonderschutz von Frauen» (Art. 60 ff.) | Enthält nur Mutterschaftsschutz (Arbeitszeit/Stillzeit, Beschäftigungs­erleichterung, gefährliche Arbeiten, Risikobeurteilung). | In Kraft (Fassung 2024-09-01) |
-| Nachtarbeitsverbot für Frauen | **Kein generelles Verbot gefunden.** Das 4. Kapitel der ArGV 1 (Art. 47–59) ist aufgehoben; die Regeln zur Nachtarbeit (Art. 24 ff.) sind geschlechtsneutral. | **aufgehoben / nicht mehr vorhanden** |
+| Nachtarbeitsverbot für Frauen | Das 4. Kapitel der ArGV 1 (Art. 47–59, Sonderschutz der Frauen) ist **aufgehoben**; die heutigen Nachtarbeitsregeln (Art. 24 ff. ArGV 1) sind geschlechtsneutral. | **Aufgehoben per 1.1.2008** durch Art. 22 der Jugendarbeitsschutzverordnung vom 28.9.2007 (AS 2007 4959) |
 | [Art. 329f OR](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_329_f) (SR 220) | Mutterschaftsurlaub **mindestens 14 Wochen**; Verlängerung bei Hospitalisierung; +2 Wochen bei Tod des anderen Elternteils. | In Kraft (Fassung 2026-10-01) |
 | [Art. 329g OR](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_329_g) | Marginalie **«Urlaub des andern Elternteils»** (nicht mehr «Vaterschaftsurlaub»): 2 Wochen für den rechtlichen Vater **oder** die Mutter als rechtlichen anderen Elternteil; innerhalb 6 Monaten. | In Kraft; Terminologie seit der Revision 2023/24 |
 | OR 63–70 | Allgemeine Pflichten aus dem Arbeitsvertrag, keine Geschlechtsbezüge. | — |
@@ -142,7 +176,7 @@ EOG — siehe Kapitel 6
 https://www.fedlex.admin.ch/eli/cc/2000/243/de · OR, Fassung 2026-10-01 —
 https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de
 
-## 9. Ehe- und Namensrecht
+## 10. Ehe- und Namensrecht
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
@@ -157,7 +191,7 @@ https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de
 
 **Quellen:** ZGB, konsolidierte Fassung 2026-07-01 — https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de
 
-## 10. Strafrecht
+## 11. Strafrecht
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
@@ -169,35 +203,35 @@ https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de
 | [Art. 198 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_198) | Sexuelle Belästigung: tätlich oder grob durch Wort, Schrift, Bild; Busse, Lernprogramm möglich. Geschlechtsneutral formuliert. | Fassung seit 1.7.2024 |
 | [Art. 119](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_119) / 120 StGB | Schwangerschaftsabbruch: Fristenlösung 12 Wochen auf schriftliches Verlangen der **schwangeren Frau**; nur Frauen betroffen. | In Kraft |
 | Art. 195 / 196 StGB | Förderung der Prostitution, sexuelle Handlungen mit Minderjährigen gegen Entgelt — geschlechtsneutral. | In Kraft |
-| Sextourismus-Kriminalisierung 2024 | **nicht gefunden** in dieser Form. | offener Punkt |
+| «Sextourismus-Kriminalisierung 2024» | **Keine eigene Norm.** Auslandtaten gegen Minderjährige sind bereits über Art. 5 Abs. 1 lit. a/abis/b StGB strafbar. Die Revision des Sexualstrafrechts (BG 16.6.2023, AS 2024 27) enthält keinen Sextourismus-Artikel (0 Treffer «Sextourismus» im Erlasstext). | **nicht gefunden** — Behauptung trifft nicht zu |
 
 **Quellen:** StGB, konsolidierte Fassung 2026-11-01 — https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de
 
-## 11. Steuerrecht
+## 12. Steuerrecht
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
 | DBG (SR 642.11) | **Keine geschlechtsbezogene Norm**: 0 Treffer für «Mann»/«Frau», 35 Treffer für «Ehegatten». Die Unterscheidung läuft über den **Zivilstand**, nicht über das Geschlecht (gemeinsame Veranlagung, Art. 9 DBG: Einkommen der Ehegatten wird zusammengerechnet). | In Kraft (Fassung 2026-09-02) |
 | Doppelverdiener / «Heiratsstrafe» | Betrifft Verheiratete gegenüber Unverheirateten, beide Geschlechter gleich. | politisches Thema, keine Geschlechtsnorm |
-| «Berufskosten-Pauschale verheiratete Frau (SESTAL)» | **nicht gefunden.** | offener Punkt |
+| «Berufskosten-Pauschale verheiratete Frau (SESTAL)» | Kein Erlass und keine Abkürzung dieses Namens in Fedlex (Titel-Abgleich ohne Treffer). | **nicht vorhanden** — Angabe falsch |
 
 **Quellen:** DBG, konsolidierte Fassung 2026-09-02 —
 https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de
 
-## 12. Bürgerrecht
+## 13. Bürgerrecht
 
 | Rechtsgrundlage | Unterschied Mann – Frau | Status 2026 |
 |---|---|---|
-| BüG (SR 141.0) | Keine geschlechtsbezogene Einbürgerungsnorm gefunden (Wohnsitzfristen, Integration, Sprache). | In Kraft; **nicht abschliessend geprüft** |
-| Art. 161 ZGB | Bürgerrecht der Ehegatten bleibt je eigenständig (siehe Kapitel 9). | In Kraft |
+| BüG (SR 141.0) | Keine Geschlechtsformulierung: 0 Treffer für «Mann», «Männer», «Frau», «Frauen»; durchgehend «Person» (18×) und «Bewerber» (22×, geschlechtsneutral gebraucht). | In Kraft (Fassung 2023-09-01) |
+| Art. 161 ZGB | Bürgerrecht der Ehegatten bleibt je eigenständig (siehe Kapitel 10). | In Kraft |
 
 **Quellen:** BüG — https://www.fedlex.admin.ch/eli/cc/2016/404/de
 
-## 13. Medien / Sendelizenz
+## 14. Medien / Sendelizenz
 
 Im RTVG wurde keine geschlechtsbezogene Norm geprüft; ein solcher Bezug ist nicht bekannt. Das Gebiet bleibt hier offen.
 
-## 14. Angleichungen 2023–2026
+## 15. Angleichungen 2023–2026
 
 | Änderung | Wirkung auf den Geschlechtsunterschied | In Kraft |
 |---|---|---|
@@ -207,24 +241,26 @@ Im RTVG wurde keine geschlechtsbezogene Norm geprüft; ein solcher Bezug ist nic
 | Revision Sexualstrafrecht (BG 16.6.2023) | Vergewaltigung geschlechtsneutral; Art. 198 neu gefasst | 1.7.2024 |
 | 13. AHV-Rente | nicht geschlechtsbezogen, wirkt aber über den Ehepaar-Plafond | 1.1.2026 |
 | Ehe für alle (BG 18.12.2020) | Abschaffung des Ehename-Zwangs; «Jeder Ehegatte behält seinen Namen» | 1.7.2022 |
-| Nachtarbeitsverbot für Frauen | aufgehoben (Zeitpunkt nicht verifiziert) | vor 2026 |
+| Nachtarbeitsverbot für Frauen | 4. Kapitel ArGV 1 aufgehoben | 1.1.2008 |
+
+## Anstehende Änderungen
+
+Beschlossen oder im Verfahren, aber **noch nicht in Kraft**. Kein Bestandteil der geltenden Unterschiede.
+
+| Vorhaben | Was sich ändert | Stand |
+|---|---|---|
+| [ZGB-Namensrecht (Pa.Iv. 17.523)](https://www.bj.admin.ch/de/doppelnamen-bei-der-heirat) | Amtlicher Doppelname bei der Heirat, mit oder ohne Bindestrich; Aufgabe des Ledignamenprinzips; keine Doppelnamen für Kinder; Übergangsrecht für bestehende Ehen | Schlussabstimmung 20.3.2026 (NR 189:3, SR 41:1); Bundesrat setzt auf **1.1.2027** in Kraft (21.10.2026); ZStV-Anpassung noch in Erarbeitung |
+| [Individualbesteuerung](https://www.estv.admin.ch/de/individualbesteuerung) | Getrennte Veranlagung aller Personen, Einheitstarif, Kinderabzug 12'000 Fr. — beseitigt die gemeinsame Veranlagung nach Art. 9 DBG | Volksabstimmung 8.3.2026: 54,2% Ja; Volksinitiative der Mitte am 29.11.2026 abgelehnt (58,9% Nein); Inkrafttreten **1.1.2032** |
+| [Hinterlassenenrenten (24.078)](https://www.bsv.admin.ch/de/anpassung-witwen-witwerrenten) | Zivilstandsunabhängige Hinterlassenenrente bis 25. Altersjahr des jüngsten Kindes; Abschaffung der lebenslangen Witwenrente; Besitzstand ab 55 (EL ab 50) — **beseitigt den Unterschied Art. 24 AHVG** | Botschaft 23.10.2024; Nationalrat 24.9.2025 (102:95); Ständerat noch offen (Stand Ende 2026) |
+| [EO-Leistungen (BG 19.12.2025, AS 2026 433)](https://www.admin.ch/de/newnsb/H1kkO6iNTyPiN3YFktVAY) | Verlängerung der MSE bei Hospitalisierung der Mutter; Verlängerung der Entschädigung des andern Elternteils; Betreuungsurlaub ab 4 Tagen Spital; Zulagen für alle EO-Urlaube. Ändert OR 329f, 329g, 329i, 336c | Referendumsfrist 17.4.2026 abgelaufen; in Kraft **1.7.2027** |
+
+Nicht als Vorhaben geführt: das AHV-Referenzalter der Frauen. Es ist kein offener Punkt, sondern
+auslaufendes Übergangsrecht (Jahrgang 1964, letzte Angleichung 2029).
 
 ## Offene Punkte
 
-1. **Zivilschutzpflicht (BZG, SR 520.1).** Fedlex führt das BZG nur als PDF; der Wortlaut von Art. 3
-   (Schutzdienstpflicht) wurde nicht geprüft. Zu klären: ob die Pflicht nur Männer trifft und wie
-   Freiwillige behandelt werden.
-2. **MSVG (SR 831.8).** Der Erlass wird ohne In-Kraft-Status geführt. Zu klären, ob er formell
-   aufgehoben wurde oder nie vollzogen ist.
-3. **Sextourismus 2024.** Im StGB (Fassung 2026-11-01) keine entsprechende Neuregelung gefunden.
-   Zu prüfen: ob die Behauptung eine Verwechslung mit Art. 5 Abs. 1 lit. c StGB (Auslandtaten) ist.
-4. **Namensrechtsrevision 2025.** Im ZGB (Fassung 2026-07-01) nicht nachweisbar. Zu prüfen, ob eine
-   solche Revision beschlossen, aber noch nicht in Kraft ist.
-5. **ELG (SR 831.30).** Referenzalter-Bezug und allfällige Zusatzleistungen nicht im Detail geprüft.
-6. **BüG (SR 141.0).** Keine geschlechtsbezogene Norm gefunden, Prüfung aber nicht abschliessend.
-7. **Zeitpunkt der Aufhebung des Nachtarbeitsverbots für Frauen** in der ArGV 1 (Kapitel 4, Art. 47–59)
-   nicht verifiziert.
-8. **«SESTAL»** — Abkürzung und Erlass nicht auffindbar; Angabe möglicherweise falsch.
-9. **Hängige Revisionsvorhaben** (Witwenrente, Individualbesteuerung, Betreuungsurlaub) wurden nicht
-   recherchiert. Für den Stand 2026 sind sie nicht Teil der geltenden Unterschiede, können sie aber
-   verändern.
+1. **MSVG (SR 831.8).** Fedlex führt nur den bibliografischen Eintrag; `hasVersion` und Manifestationen
+   fehlen, ein In-Kraft-Status ist nicht gesetzt. Fehlt: Wortlaut und ob der Erlass je in Kraft war oder
+   formell aufgehoben wurde. Die materielle Mutterschaftsversicherung läuft nachweislich über das EOG.
+2. **Art. 35a ArG (Kündigungsschutz).** Der Wortlaut konnte nicht gelesen werden (Abruf lieferte die
+   Web-Hülle statt des Textes). Offen ist nur die Formulierung, nicht die Existenz der Norm.
