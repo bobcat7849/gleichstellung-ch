@@ -363,6 +363,21 @@
   .points--dense { gap: .5rem; }
   .points--dense li { font-size: .86rem; }
 
+  .summary { gap: .6rem; }
+  .summary li { font-size: .9rem; }
+  .norm { color: var(--muted); }
+
+  .summary-note {
+    margin-top: 1rem;
+    padding-top: .7rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .76rem;
+    line-height: 1.42;
+  }
+
+  .summary-note strong { color: var(--amber); }
+
   .tag {
     display: inline-block;
     padding: .12rem .35rem;
@@ -696,7 +711,7 @@
       </div>
       <p class="title-source"><strong>Quellen:</strong> konsolidierte Fedlex-Texte (fedlex.admin.ch), nur Bundesrecht, Stand 12.2026 — Details, Methodik und Normliste: <a href="research/legal-gender-differences-switzerland.md">research/legal-gender-differences-switzerland.md</a>.</p>
       <footer class="slide__foot">
-        <span>Gleichstellung CH · Bundesrecht · Fedlex · 11 Folien</span>
+        <span>Gleichstellung CH · Bundesrecht · Fedlex · 12 Folien</span>
       </footer>
     </div>
   </section>
@@ -709,7 +724,7 @@
         <span class="slide__num">02</span>
       </header>
       <h2>Themen im Überblick</h2>
-      <p class="lead">Neun Rechtsgebiete — jede Zeile führt direkt zur Folie.</p>
+      <p class="lead">Neun Rechtsgebiete und die Zusammenfassung — jede Zeile führt direkt zur Folie.</p>
 
       <ol class="toc">
         <li>
@@ -802,10 +817,20 @@
             <span class="toc__slide">Folie 11</span>
           </a>
         </li>
+        <li>
+          <a href="#folie-12">
+            <span class="toc__num">10</span>
+            <span class="toc__text">
+              <span class="toc__title">Zusammenfassung</span>
+              <span class="toc__hint">Die Unterschiede, die 2026 bestehen</span>
+            </span>
+            <span class="toc__slide">Folie 12</span>
+          </a>
+        </li>
       </ol>
 
       <footer class="slide__foot">
-        <span>Neun Themen · direkt zur Folie</span>
+        <span>Zehn Themen · direkt zur Folie</span>
       </footer>
     </div>
   </section>
@@ -829,9 +854,11 @@
         </ul>
 
         <div class="stack">
-          <div class="card card--warn">
-            <h3>Zivilschutz <span class="tag tag--open">offen</span></h3>
-            <p><strong>BZG (SR 520.1):</strong> Schutzdienstpflicht nach verbreiteter Darstellung männerbezogen. Der Wortlaut wurde nicht geprüft — Fedlex führt das BZG nur als PDF, kein HTML.</p>
+          <div class="card card--accent">
+            <h3>Zivilschutz <span class="tag tag--none">SR 520.1</span></h3>
+            <p><strong>Art. 29 Abs. 1 BZG:</strong> «Schutzdienstpflichtig sind sämtliche Männer mit Schweizer Bürgerrecht, die für die Schutzdienstleistung tauglich sind.» Frauen sind nicht schutzdienstpflichtig.</p>
+            <p><strong>Art. 33 Abs. 1 lit. c BZG:</strong> Frauen können ab 18 freiwillig Schutzdienst leisten; es besteht kein Anspruch darauf.</p>
+            <p class="small">BZG vom 20.12.2019, in Kraft seit 1.1.2021.</p>
           </div>
           <div class="card">
             <h3>Auf einen Blick</h3>
@@ -841,7 +868,7 @@
       </div>
 
       <footer class="slide__foot">
-        <span>Fedlex: BV (2026-03-08) · MG (2026-06-01) · EOG (2026-06-01)</span>
+        <span>Fedlex: BV (2026-03-08) · MG (2026-06-01) · BZG (2026-01-01) · EOG (2026-06-01)</span>
       </footer>
     </div>
   </section>
@@ -873,12 +900,12 @@
         </ul>
         <ul class="points points--dense">
           <li><strong>IV (SR 831.20):</strong> keine geschlechtsbezogene Leistungsnorm gefunden.</li>
-          <li><strong>ELG (SR 831.30):</strong> Referenzalter folgt der AHV; die Frauen-Staffel wirkt übergangsweise. Im Detail nicht geprüft <span class="tag tag--open">offen</span>.</li>
+          <li><strong>ELG (SR 831.30):</strong> keine Geschlechtsbezüge im ganzen Erlass. Einzige mittelbare Wirkung: Art. 4 Abs. 1 lit. abis verweist bei der Witwen-/Witwerrente auf das AHV-Referenzalter — nur Jahrgänge 1961–1963.</li>
         </ul>
       </div>
 
       <footer class="slide__foot">
-        <span>Fedlex: AHVG (2026-01-01) · AHVV · ELG</span>
+        <span>Fedlex: AHVG (2026-01-01) · AHVV · ELG (2026-01-01)</span>
       </footer>
     </div>
   </section>
@@ -1137,6 +1164,34 @@
     </div>
   </section>
 
+  <!-- 12 Zusammenfassung -->
+  <section class="slide" id="folie-12" aria-label="Zusammenfassung">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Zusammenfassung · Stand 2026</p>
+        <span class="slide__num">12</span>
+      </header>
+      <h2>Zusammenfassung — die Unterschiede, die 2026 bestehen</h2>
+      <p class="lead">Norm-Zitate in Klammern; Details auf den Themenfolien.</p>
+
+      <ul class="points summary">
+        <li>Militärdienstpflicht nur für Männer; für Frauen freiwillig <span class="norm">(Art. 59 BV · Art. 2, 3 MG)</span></li>
+        <li>Zivilschutz: Schutzdienstpflicht nur für Männer, Frauen freiwillig <span class="norm">(Art. 29 Abs. 1, Art. 33 Abs. 1 lit. c BZG)</span></li>
+        <li>Witwenrente ohne Kinder: nur Witwen ab 45 und 5 Ehejahren <span class="norm">(Art. 24 Abs. 1 AHVG)</span></li>
+        <li>Elternentschädigung: Mutter 98 Taggelder, anderer Elternteil 14 <span class="norm">(Art. 16b/16d vs. 16k EOG)</span> — Anspruch seit 2024 geschlechtsneutral</li>
+        <li>Mutterschutz: Arbeitsverbote, Kündigungsschutz, Stillzeit — trifft faktisch nur Frauen <span class="norm">(Art. 35/35a ArG, ArGV 1 Kap. 5)</span></li>
+        <li>Schwangerschaftsabbruch im Fristenmodell nur auf Verlangen der schwangeren Frau <span class="norm">(Art. 119 StGB)</span></li>
+        <li>Genitalverstümmelung nur weiblich strafbar <span class="norm">(Art. 124 StGB)</span></li>
+      </ul>
+
+      <p class="summary-note"><strong>Auslaufend (Übergangsrecht bis 2029):</strong> AHV-Referenzalter nach Jahrgang 1960–1964; ELG folgt über Art. 4 Abs. 1 lit. abis.</p>
+
+      <footer class="slide__foot">
+        <span>Stand 2026-12 · Quellen: Folie 1</span>
+      </footer>
+    </div>
+  </section>
+
 </main>
 
 <nav class="controls" aria-label="Foliennavigation">
@@ -1144,7 +1199,7 @@
   <button type="button" id="next" aria-label="Weiter zur nächsten Folie">Weiter →</button>
 </nav>
 
-<div class="counter" id="counter" aria-hidden="true">1 / 11</div>
+<div class="counter" id="counter" aria-hidden="true">1 / 12</div>
 <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
 <script>
